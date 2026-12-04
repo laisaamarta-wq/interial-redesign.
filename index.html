@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INTERIAL — Interior Design Studio in Riga</title>
+<meta name="description" content="INTERIAL is an interior design studio in Riga creating thoughtful, timeless interiors — from the first concept to the completed interior.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/bergi_04.webp" imagesrcset="img/s/bergi_04.webp 900w, img/bergi_04.webp 1800w" imagesizes="100vw">
+<style>
+/* VOICE  quiet luxury with an editor's wit — a monograph that moves
+   IDEA   an architecture magazine come alive: plates that open like doors, chapters in different paper stocks
+   PICTURE the studio's own interiors, full-bleed, sliding sideways like a gallery wall
+   COLOUR ivory, limestone, sand paper; charcoal and deep brown night chapters; brass for italics and numerals
+   TYPE   Playfair Display (roman, italic, semibold) · Bodoni Moda numerals · Cormorant italic notes · Manrope structure */
+:root{--ivory:#F4F1EB;--lime:#E5DED3;--sand:#C8BBAA;--taupe:#9B8E80;--brown:#40372F;--char:#262522;--white:#FAF9F6;--brass:#A88A5E;--brass2:#CDB48A;
+--disp:"Playfair Display",Didot,"Times New Roman",serif;--num:"Bodoni Moda",Didot,serif;--note:"Cormorant Garamond",Garamond,serif;--sans:Manrope,"Helvetica Neue",Arial,sans-serif;
+--ease:cubic-bezier(.77,0,.18,1);--out:cubic-bezier(.16,1,.3,1);--pad:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;background:var(--ivory);color:var(--brown);font:400 16.5px/1.72 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:1.5px solid var(--brass);outline-offset:4px}
+.wrap{max-width:1520px;margin:0 auto;padding:0 var(--pad)}
+.eb{font:500 11px/1.4 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--taupe);display:inline-flex;align-items:center;gap:14px}
+.eb i{font:italic 400 15px/1 var(--num);letter-spacing:0;text-transform:none;color:var(--brass)}
+.hd2{font:400 clamp(34px,4.1vw,68px)/1.06 var(--disp);letter-spacing:-.02em;margin:0;color:var(--char);text-wrap:balance}
+em{font-style:italic;color:var(--brass)}b{font-weight:600}
+.dk em{color:var(--brass2)}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.w>span{display:inline-block;transform:translateY(110%);transition:transform 1.3s var(--out) calc(var(--d,0)*55ms)}
+.in .w>span,.w.in>span{transform:none}
+.sw{opacity:.16;transition:opacity .2s linear}
+[data-r]{opacity:0;transform:translateY(40px);transition:opacity 1.3s var(--out),transform 1.3s var(--out)}
+[data-r].in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;gap:16px;min-height:56px;padding:0 32px;border:1px solid currentColor;border-radius:60px;font:500 11.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;position:relative;overflow:hidden;isolation:isolate;transition:color .6s var(--out),border-color .6s,transform .5s var(--out)}
+.btn::after{content:"";position:absolute;left:50%;top:100%;width:140%;aspect-ratio:1;border-radius:50%;background:var(--char);transform:translate(-50%,0) scale(0);transition:transform .8s var(--out);z-index:-1}
+.btn:hover::after{transform:translate(-50%,-50%) scale(1)}.btn:hover{color:var(--ivory);border-color:var(--char)}
+.btn.solid{background:var(--char);color:var(--ivory);border-color:var(--char)}.btn.solid::after{background:var(--brass)}.btn.solid:hover{border-color:var(--brass)}
+.btn.light{color:var(--white)}.btn.light::after{background:var(--ivory)}.btn.light:hover{color:var(--char);border-color:var(--ivory)}
+.btn .ar{width:18px;height:1px;background:currentColor;position:relative;transition:width .5s var(--out)}.btn .ar::after{content:"";position:absolute;right:0;top:-3px;width:7px;height:7px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+.btn:hover .ar{width:30px}
+.ul{position:relative;display:inline-block;padding-bottom:4px;font:500 11.5px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.ul::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform-origin:right;transition:transform .6s var(--out)}.ul:hover::after{transform:scaleX(0)}
+.ph{overflow:hidden;position:relative;background:var(--lime)}.ph img{width:100%;height:100%;object-fit:cover}
+.par img{transform:scale(1.18);will-change:transform}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}[data-r]{opacity:1;transform:none}.w>span{transform:none}.sw{opacity:1}}
+</style>
+</head>
+<body>
+<style>
+.pl{position:fixed;inset:0;z-index:100;background:var(--lime);color:var(--char);overflow:hidden}
+.pl.gone{display:none}
+.pl .pimg{position:absolute;inset:0;clip-path:var(--clip);will-change:clip-path}
+.pl .pimg img{width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
+.pl.exit .pimg{transition:clip-path 1.35s var(--ease)}
+.pl .arc{position:absolute;border:1px solid var(--brass);border-bottom:0;pointer-events:none;transition:opacity .5s}
+.pl .arc::after{content:"";position:absolute;left:-1px;right:-1px;bottom:0;height:1px;background:var(--brass)}
+.pl .top{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:12px;transition:opacity .5s,transform .8s var(--out)}
+.pl svg{width:30px;height:18px;color:var(--brass);opacity:0;animation:plin .9s var(--out) .1s forwards}
+.pl .wm{font:300 15px/1 var(--sans);letter-spacing:.62em;margin-right:-.62em;display:flex}
+.pl .wm span{opacity:0;transform:translateY(10px);animation:plin .9s var(--out) forwards}
+.pl .bot{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:12px;transition:opacity .5s,transform .8s var(--out)}
+.pl .pct{font:italic 400 clamp(40px,4.4vw,64px)/1 var(--num);color:var(--char);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.pl .pct small{font-size:.42em;color:var(--brass);margin-left:4px}
+.pl .tg{font:500 9.5px/1 var(--sans);letter-spacing:.38em;text-transform:uppercase;color:var(--taupe)}
+.pl.exit .arc,.pl.exit .top,.pl.exit .bot{opacity:0}.pl.exit .top{transform:translateY(-20px)}.pl.exit .bot{transform:translateY(20px)}
+@media(max-width:760px){.pl .pimg img{object-position:62% 50%}}
+@keyframes plin{to{opacity:1;transform:none}}
+.hd{position:fixed;inset:0 0 auto;z-index:50;color:var(--white);transition:background .6s,color .6s,transform .7s var(--out)}
+.hd .in{display:flex;align-items:center;justify-content:space-between;height:86px;padding:0 var(--pad);gap:24px}
+.hd.solid{background:rgba(244,241,235,.86);-webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3);color:var(--char)}
+.hd.hide{transform:translateY(-100%)}
+.logo{display:flex;flex-direction:column;align-items:center;gap:5px;line-height:1}.logo svg{width:24px;height:14px}
+.logo b{font:300 15px/1 var(--sans);letter-spacing:.46em;margin-right:-.46em}
+.nav{display:flex;gap:clamp(18px,2.4vw,42px)}
+.nav a{font:500 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;position:relative;padding:10px 0;display:inline-block;transition:color .4s}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--brass);transform:scaleX(0);transform-origin:right;transition:transform .6s var(--out)}
+.nav a:hover::after{transform:scaleX(1);transform-origin:left}.hd.solid .nav a:hover{color:var(--brass)}
+.hr{display:flex;align-items:center;gap:22px}
+.lang{display:flex;gap:2px;font:500 11px/1 var(--sans);letter-spacing:.14em}
+.lang button{padding:8px 6px;opacity:.5;min-height:36px;transition:opacity .3s}.lang button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.hd .btn{min-height:46px;padding:0 22px;font-size:10.5px}
+.hd:not(.solid) .btn::after{background:var(--ivory)}.hd:not(.solid) .btn:hover{color:var(--char);border-color:var(--ivory)}
+.burger{display:none;width:44px;height:44px;position:relative}.burger i{position:absolute;left:10px;right:10px;height:1px;background:currentColor;transition:transform .5s var(--out)}.burger i:first-child{top:18px}.burger i:last-child{top:26px}
+.mm{position:fixed;inset:0;z-index:49;background:var(--char);color:var(--ivory);display:flex;flex-direction:column;padding:110px var(--pad) 36px;clip-path:circle(0% at calc(100% - 40px) 40px);transition:clip-path 1s var(--ease);visibility:hidden}
+.mm.open{clip-path:circle(150% at calc(100% - 40px) 40px);visibility:visible}
+.mm nav{display:flex;flex-direction:column;margin-bottom:auto;counter-reset:m}
+.mm nav a{font:400 clamp(38px,10vw,58px)/1.18 var(--disp);counter-increment:m;display:flex;align-items:baseline;gap:14px}
+.mm nav a::before{content:counter(m,decimal-leading-zero);font:italic 400 14px/1 var(--num);color:var(--brass2)}
+.mm nav a:nth-child(even){font-style:italic;color:var(--brass2)}
+.mm .mmf{display:flex;justify-content:space-between;align-items:end;gap:20px;font-size:14px;border-top:1px solid rgba(244,241,235,.15);padding-top:22px;flex-wrap:wrap}
+body.menu .burger i:first-child{transform:translateY(4px) rotate(45deg)}body.menu .burger i:last-child{transform:translateY(-4px) rotate(-45deg)}
+body.menu .hd{color:var(--ivory);background:transparent;backdrop-filter:none}
+@media(max-width:1080px){.nav,.hd .btn{display:none}.burger{display:block}}
+.cur{position:fixed;left:0;top:0;z-index:70;pointer-events:none;mix-blend-mode:normal}
+.cur .dot{position:absolute;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--brass);transition:transform .4s var(--out),opacity .3s}
+.cur .ring{position:absolute;width:104px;height:104px;margin:-52px 0 0 -52px;border-radius:50%;background:rgba(244,241,235,.94);color:var(--char);display:grid;place-items:center;font:italic 400 19px/1 var(--disp);transform:scale(0);transition:transform .5s var(--out)}
+.cur.big .ring{transform:scale(1)}.cur.big .dot{opacity:0}
+@media(pointer:coarse){.cur{display:none}}
+</style>
+<div class="pl" id="pl" aria-hidden="true">
+ <div class="pimg"><img src="img/bergi_04.webp" srcset="img/s/bergi_04.webp 900w, img/bergi_04.webp 1800w" sizes="100vw" alt=""></div>
+ <div class="arc" id="parc"></div>
+ <div class="top" id="ptop"><svg viewBox="0 0 28 16"><path d="M2 10.6 14 1l12 9.6h-3.9L14 4.4l-8.1 6.2Z" fill="currentColor"/><path d="M6.4 15.2 14 9.1l7.6 6.1h-3.3L14 11.8l-4.3 3.4Z" fill="currentColor" opacity=".55"/></svg><div class="wm"></div></div>
+ <div class="bot" id="pbot"><div class="pct"><span id="plN">0</span><small>%</small></div><div class="tg">Interior design studio · Riga</div></div>
+</div>
+<header class="hd" id="hd"><div class="in">
+ <a href="#top" class="logo" aria-label="INTERIAL — home"><svg viewBox="0 0 28 16" aria-hidden="true"><path d="M2 10.6 14 1l12 9.6h-3.9L14 4.4l-8.1 6.2Z" fill="currentColor"/><path d="M6.4 15.2 14 9.1l7.6 6.1h-3.3L14 11.8l-4.3 3.4Z" fill="currentColor" opacity=".55"/></svg><b>INTERIAL</b></a>
+ <nav class="nav" aria-label="Main" id="nav"></nav>
+ <div class="hr"><div class="lang" role="group" aria-label="Language" id="lang"></div><a href="#contact" class="btn mag" id="navCta"></a><button class="burger" id="burger" aria-expanded="false" aria-controls="mm" aria-label="Menu"><i></i><i></i></button></div>
+</div></header>
+<div class="mm" id="mm" aria-hidden="true"><nav id="mnav" aria-label="Mobile"></nav><div class="mmf"><div><div>+371 29680256</div><div>siainterial@gmail.com</div></div><div class="lang" id="mlang" role="group" aria-label="Language"></div></div></div>
+<div class="cur" id="cur" aria-hidden="true"><span class="dot"></span><span class="ring" id="curL"></span></div>
+
+<main id="home">
+<style>
+.hero{position:relative;height:100svh;min-height:640px;background:var(--ivory)}
+.hero .fr{position:absolute;inset:0;overflow:hidden;clip-path:inset(0 50% 0 50%);transition:clip-path 1.9s var(--ease)}
+.open .hero .fr{clip-path:inset(0)}
+.ready .hero .fr{clip-path:inset(var(--ci,0px) var(--ci,0px) var(--ci,0px) var(--ci,0px) round var(--cr,0px));transition:none}
+.hero .fr img{width:100%;height:100%;object-fit:cover;transform:scale(1.22);transition:transform 3s var(--out)}
+.open .hero .fr img{transform:scale(var(--hs,1.04))}
+.ready .hero .fr img{transition:none}
+.hero .sc{position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,22,18,.52),rgba(26,22,18,.12) 50%,rgba(26,22,18,0) 72%),linear-gradient(0deg,rgba(26,22,18,.5),rgba(26,22,18,0) 45%)}
+.hero .c{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(54px,9vh,110px);color:var(--white);transform:translateY(var(--hy,0));opacity:var(--ho,1)}
+.hero .eb{color:rgba(250,249,246,.85)}.hero .eb i{color:var(--brass2)}
+.hero h1{font:400 clamp(42px,5.6vw,100px)/1.02 var(--disp);letter-spacing:-.025em;margin:20px 0 34px;max-width:1150px;text-wrap:balance}
+.hero h1 em{color:#E6D2A8;text-shadow:0 2px 24px rgba(0,0,0,.25)}.hero h1 b{font-weight:600}
+.hero .row{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.hero p{font:300 clamp(16px,1.2vw,18.5px)/1.65 var(--sans);max-width:470px;margin:0;color:rgba(250,249,246,.92)}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .fd{opacity:0;transform:translateY(24px);transition:opacity 1.3s var(--out) 1.1s,transform 1.3s var(--out) 1.1s}.open .hero .fd{opacity:1;transform:none}
+.hero .tag{position:absolute;top:130px;right:var(--pad);color:rgba(250,249,246,.9);text-align:right;font:italic 400 18px/1.3 var(--disp)}
+.hero .tag small{display:block;font:500 10.5px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;font-style:normal;opacity:.8;margin-top:8px}
+@media(max-width:760px){.hero .sc{background:linear-gradient(0deg,rgba(26,22,18,.76),rgba(26,22,18,.2) 62%,rgba(26,22,18,.12))}.hero .fr img{object-position:62% 50%}.hero .tag{display:none}}
+</style>
+<section class="hero" id="top" aria-label="Intro">
+ <div class="fr"><img id="heroImg" src="img/bergi_04.webp" srcset="img/s/bergi_04.webp 900w, img/bergi_04.webp 1800w" sizes="100vw" alt="Living room of the private house in Bergi by INTERIAL" fetchpriority="high"></div>
+ <div class="sc"></div>
+ <div class="tag fd">Bergi, 230 m²<small data-t="house"></small></div>
+ <div class="c"><div class="eb fd"><i>№ 1</i><span data-t="heroEyebrow"></span></div><h1 id="heroT" data-h="heroTitle"></h1>
+  <div class="row fd"><p data-t="heroSub"></p><div class="ctas"><a class="btn light mag" href="#projects"><span data-t="heroCta1"></span><span class="ar"></span></a><a class="btn light mag" href="#contact" style="border-color:rgba(250,249,246,.4)"><span data-t="heroCta2"></span></a></div></div></div>
+</section>
+
+<style>
+.std{padding:clamp(90px,10vw,150px) 0 clamp(80px,9vw,130px)}
+.std .top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px;align-items:end;margin-bottom:clamp(50px,6vw,90px);padding-bottom:clamp(36px,4vw,56px);border-bottom:1px solid rgba(64,55,47,.14)}
+.std .top .l{grid-column:1/8}
+.std .top .l h2{margin-top:22px}
+.stmt{grid-column:9/13;margin:0;font:400 clamp(19px,1.55vw,24px)/1.45 var(--disp);color:var(--char);position:relative;padding-left:22px;border-left:1px solid var(--brass)}
+.stmt::before{content:"“";position:absolute;left:18px;top:-.55em;font:400 2.6em/1 var(--num);color:var(--brass);opacity:.5;transform:translateX(-50%)}
+.std .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(16px,2.2vw,36px);align-items:start}
+.std .pics{grid-column:1/6;position:sticky;top:110px;padding-bottom:clamp(60px,7vw,110px)}
+.std .im1{aspect-ratio:4/4.6;margin:0}
+.std .im2{position:absolute;right:-12%;bottom:0;width:46%;aspect-ratio:3/4;margin:0;border:8px solid var(--ivory);z-index:2}
+.std .im2 .cap{display:none}
+.fb{grid-column:7/13;padding-top:4px}
+.fb .my{font:italic 400 clamp(18px,1.4vw,21px)/1 var(--note);color:var(--taupe);display:block}
+.fb .nm{font:400 clamp(40px,3.8vw,64px)/1 var(--disp);letter-spacing:-.025em;color:var(--char);margin:8px 0 14px}
+.fb .role{display:flex;align-items:center;gap:14px;font:500 10.5px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--taupe)}
+.fb .role::before{content:"";width:40px;height:1px;background:var(--brass)}
+.fb .lead{font:400 clamp(19px,1.5vw,23px)/1.5 var(--disp);color:var(--brown);margin:clamp(28px,3vw,40px) 0 clamp(28px,3vw,40px);letter-spacing:-.005em}
+.fb .lead b{color:var(--char)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(64,55,47,.16);border-bottom:1px solid rgba(64,55,47,.16)}
+.facts>div{padding:18px 16px 18px 0}.facts>div+div{padding-left:16px;border-left:1px solid rgba(64,55,47,.12)}
+.facts dt{display:flex;align-items:baseline;gap:8px;font:500 10px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--taupe);margin-bottom:10px}
+.facts dt i{font:italic 400 13px/1 var(--num);letter-spacing:0;color:var(--brass)}
+.facts dd{margin:0;font:400 17px/1.35 var(--disp);color:var(--char)}
+.fb .body{columns:2;column-gap:30px;margin-top:26px}
+.fb .body p{margin:0 0 12px;font:400 15.5px/1.7 var(--sans);color:var(--brown);break-inside:avoid}
+.fb .body b{font-weight:600;color:var(--char)}
+.fb .close{margin-top:20px;padding-top:22px;border-top:1px solid rgba(64,55,47,.12);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.fb .close p{margin:0;font:italic 400 clamp(17px,1.3vw,20px)/1.45 var(--note);color:var(--brown);max-width:400px}
+.fb .close .sg{font:italic 400 28px/1 var(--note);color:var(--char);white-space:nowrap;transform:rotate(-4deg);display:inline-block}
+.fb .close .sg::after{content:"";display:block;height:1px;background:var(--brass);margin-top:6px;transform:scaleX(.8);transform-origin:left}
+.cap{font:italic 400 15px/1.3 var(--note);color:var(--taupe);margin-top:12px;display:flex;justify-content:space-between}
+@media(max-width:900px){.std .top .l,.stmt{grid-column:1/-1}.std .pics{grid-column:1/-1;position:relative;top:0;padding-bottom:40px;margin-right:12%}.fb{grid-column:1/-1;margin-top:20px}.fb .body{columns:1}}
+@media(max-width:560px){.facts{grid-template-columns:1fr}.facts>div+div{padding-left:0;border-left:0;border-top:1px solid rgba(64,55,47,.12)}.fb .close{grid-template-columns:1fr}}
+</style>
+<section class="std" id="studio">
+ <div class="wrap">
+  <div class="top"><div class="l"><div class="eb" data-r><i>I.</i><span data-t="studioLabel"></span></div><h2 class="hd2" data-h="studioTitle"></h2></div><p class="stmt" id="stmt" data-sw="statement"></p></div>
+  <div class="g">
+   <div class="pics">
+    <figure class="im1"><div class="ph par" style="height:100%"><img src="img/s/bergi_02.webp" srcset="img/s/bergi_02.webp 900w, img/bergi_02.webp 1800w" sizes="(max-width:900px) 84vw, 40vw" alt="Lounge with fireplace, private house in Bergi" loading="lazy" style="object-position:60% 50%"></div><figcaption class="cap"><span>Bergi</span><span>230 m²</span></figcaption></figure>
+    <figure class="im2"><div class="ph par" style="height:100%"><img src="img/s/alberta_13.webp" srcset="img/s/alberta_13.webp 900w, img/alberta_13.webp 1800w" sizes="(max-width:900px) 40vw, 18vw" alt="Gilded sconce on designer wallpaper, Alberta iela" loading="lazy"></div></figure>
+   </div>
+   <div class="fb" id="fb"></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.mq{overflow:hidden;padding:clamp(26px,3vw,44px) 0;border-top:1px solid rgba(64,55,47,.12);border-bottom:1px solid rgba(64,55,47,.12);white-space:nowrap}
+.mq .t{display:inline-flex;align-items:baseline;gap:1.1em;font:400 clamp(26px,2.9vw,46px)/1.1 var(--disp);letter-spacing:-.01em;color:var(--char);animation:mq 70s linear infinite;padding-right:1.1em}
+.mq .t span::after{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--brass);vertical-align:.32em;margin-left:1.1em}
+.mq .t span:nth-child(even){font-style:italic;color:var(--brass)}
+.mq .t.o{font:500 10.5px/1 var(--sans);letter-spacing:.42em;text-transform:uppercase;color:var(--taupe);animation-direction:reverse;animation-duration:90s;gap:3em;padding-right:3em;margin-top:18px}
+.mq .t.o span:nth-child(even){font-style:normal;color:var(--taupe)}
+.mq .t.o span::after{width:3px;height:3px;margin-left:3em;vertical-align:.2em}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div><div class="t" id="mq1"></div></div><div><div class="t o" id="mq2"></div></div></div>
+
+<style>
+.figs{background:var(--char);color:var(--ivory);padding:clamp(100px,11vw,170px) 0}
+.figs .eb{color:var(--sand)}
+.figs .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(50px,6vw,90px);border-top:1px solid rgba(244,241,235,.14)}
+.fg{padding:34px clamp(14px,2.2vw,36px) 10px;border-left:1px solid rgba(244,241,235,.14);position:relative}
+.fg:first-child{border-left:0;padding-left:0}
+.fg:nth-child(even){margin-top:clamp(40px,6vw,100px)}
+.od{display:flex;font:400 clamp(64px,7.4vw,130px)/1 var(--num);letter-spacing:-.04em;height:1em;overflow:hidden;color:var(--ivory)}
+.od .col{display:flex;flex-direction:column;align-self:flex-start;transform:translateY(0);transition:transform 2.2s cubic-bezier(.2,.7,.1,1)}
+.od .col span{height:1em;line-height:1;flex:none;text-align:center}
+.od sup{font:italic 400 .45em/1 var(--num);color:var(--brass2);margin-left:.06em;align-self:flex-start;margin-top:.1em}
+.fg p{margin:22px 0 0;max-width:240px;font:italic 400 clamp(18px,1.4vw,22px)/1.35 var(--note);color:rgba(244,241,235,.78)}
+@media(max-width:900px){.figs .g{grid-template-columns:1fr 1fr;row-gap:30px}.fg:nth-child(3){border-left:0;padding-left:0}.fg:nth-child(even){margin-top:0}}
+</style>
+<section class="figs dk" aria-label="Studio in figures"><div class="wrap"><div class="eb" data-r><i>II.</i><span data-t="numbersLabel"></span></div><div class="g" id="stats"></div></div></section>
+
+<style>
+.svc{padding:clamp(100px,11vw,170px) 0}
+.svc .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(20px,3vw,56px);align-items:start}
+.svc .side{grid-column:1/6;position:sticky;top:110px}
+.svc .side h2{margin:22px 0 18px}
+.svc .side p{margin:0 0 30px;font:italic 400 clamp(18px,1.4vw,21px)/1.5 var(--note);color:var(--taupe);max-width:420px}
+.svc .frame{position:relative;aspect-ratio:5/4;overflow:hidden;background:var(--lime)}
+.svc .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);transition:clip-path 1s var(--ease)}
+.svc .frame img.on{clip-path:inset(0)}
+.svc .frame .tg{position:absolute;left:16px;bottom:14px;z-index:99;font:italic 400 15px/1 var(--num);color:var(--white);text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.sl{grid-column:7/13;list-style:none;margin:0;padding:0;border-top:1px solid rgba(64,55,47,.18)}
+.sl li{border-bottom:1px solid rgba(64,55,47,.18);position:relative}
+.sl .row{display:grid;grid-template-columns:44px 1fr auto;align-items:start;gap:18px;width:100%;text-align:left;padding:24px 0 22px;position:relative;z-index:1}
+.sl li::before{content:"";position:absolute;inset:0 -16px;background:#EEE9E1;transform:scaleY(0);transform-origin:bottom;transition:transform .7s var(--out)}
+.sl li:hover::before,.sl li.act::before,.sl li.open::before{transform:scaleY(1)}
+.sl .i{font:italic 400 16px/1.9 var(--num);color:var(--brass)}
+.sl h3{margin:0 0 8px;font:400 clamp(23px,2vw,31px)/1.15 var(--disp);letter-spacing:-.01em;color:var(--char);transition:color .4s}
+.sl li:hover h3,.sl li.act h3,.sl li.open h3{font-style:italic;color:var(--brown)}
+.sl .sh{display:block;font:400 15.5px/1.6 var(--sans);color:var(--brown);max-width:460px}
+.sl .x{width:38px;height:38px;border:1px solid rgba(64,55,47,.3);border-radius:50%;position:relative;flex:none;margin-top:2px;transition:background .4s,transform .6s var(--out)}
+.sl .x::before,.sl .x::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1px;background:currentColor;transform:translate(-50%,-50%)}.sl .x::after{transform:translate(-50%,-50%) rotate(90deg)}
+.sl li.open .x{background:var(--char);color:var(--ivory);transform:rotate(45deg)}
+.sl .mo{display:grid;grid-template-rows:0fr;transition:grid-template-rows .9s var(--ease);position:relative;z-index:1}
+.sl li.open .mo{grid-template-rows:1fr}.sl .mo>div{overflow:hidden}
+.sl .mo .in2{padding:0 56px 26px 62px}
+.sl .mo p{margin:0 0 16px;font:italic 400 clamp(17px,1.3vw,20px)/1.55 var(--note);color:var(--char)}
+.sl .mi{display:none}
+.sl .mc{display:none}
+.swh{display:none}
+@media(max-width:900px){.svc .side,.sl{grid-column:1/-1;position:relative;top:0}.svc .frame{display:none}.svc .side p{margin-bottom:6px}
+.sl{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;border-top:0;margin:0 calc(var(--pad)*-1);padding:6px var(--pad) 8px;scroll-padding-left:var(--pad);scrollbar-width:none;align-items:flex-start}.sl::-webkit-scrollbar{display:none}
+.sl li{flex:0 0 78vw;max-width:340px;scroll-snap-align:start;border:1px solid rgba(64,55,47,.14);background:var(--white)}
+.sl li::before{display:none}
+.sl .mc{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.sl .row{grid-template-columns:30px 1fr auto;padding:18px 16px 18px}
+.sl h3{font-size:22px}.sl .sh{font-size:14.5px}
+.sl .mo .in2{padding:0 16px 20px}
+.swh{display:flex;align-items:center;gap:12px;margin-top:18px;font:500 10px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--taupe)}.swh i{width:40px;height:1px;background:var(--brass)}}
+.pv{display:none!important;position:fixed;left:0;top:0;z-index:40;width:clamp(220px,18vw,300px);aspect-ratio:4/5;pointer-events:none;overflow:hidden;clip-path:inset(50% 50% 50% 50%);transition:clip-path .7s var(--ease)}
+.pv.on{clip-path:inset(0)}
+.pv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);transition:clip-path .8s var(--ease)}
+.pv img.on{clip-path:inset(0)}
+@media(max-width:900px){.svc .hdr .eb,.svc .hdr h2,.svc .hdr p{grid-column:1/-1}.sl .row{grid-template-columns:44px 1fr auto}.sl .mo .in2{grid-template-columns:1fr}.sl .mo p,.sl .mo a{grid-column:1;justify-self:start}.sl .mi{display:block;aspect-ratio:16/10;object-fit:cover;width:100%;margin-bottom:24px}.pv{display:none}}
+@media(pointer:coarse){.pv{display:none}}
+</style>
+<section class="svc" id="services">
+ <div class="wrap g">
+  <div class="side"><div class="eb" data-r><i>III.</i><span data-t="servicesLabel"></span></div><h2 class="hd2" data-h="servicesTitle"></h2><p data-r data-t="servicesIntro"></p><div class="frame" id="sframe" aria-hidden="true"><span class="tg" id="stag">01</span></div></div>
+  <ol class="sl" id="svcList"></ol>
+  <div class="swh" style="grid-column:1/-1"><i></i><span data-t="dragHint"></span></div>
+ </div>
+</section>
+<div class="pv" id="pv" aria-hidden="true"></div>
+
+<style>
+.cr{background:var(--lime);padding:clamp(110px,12vw,190px) 0 clamp(80px,8vw,130px)}
+.cr .hdr{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px;margin-bottom:clamp(44px,5vw,70px);align-items:end}
+.cr .hdr .l{grid-column:1/8}.cr .hdr h2{margin-top:22px}
+.cr .hdr p{grid-column:9/13;margin:0;padding-left:22px;border-left:1px solid var(--brass);font:italic 400 clamp(19px,1.5vw,23px)/1.5 var(--note);color:var(--brown)}
+.cmp{position:relative;height:min(88vh,62vw);margin:0 var(--pad);overflow:hidden;user-select:none;touch-action:pan-y;cursor:ew-resize;background:var(--sand)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp .aft{clip-path:inset(0 0 0 var(--p,50%))}
+.cmp .hdl{position:absolute;top:0;bottom:0;left:var(--p,50%);width:1px;background:var(--white)}
+.cmp .knob{position:absolute;left:var(--p,50%);top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:1px solid rgba(250,249,246,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);background:rgba(250,249,246,.18);display:grid;place-items:center;color:var(--white);transition:transform .4s var(--out)}
+.cmp:active .knob{transform:scale(.9)}.cmp .knob svg{width:34px;height:12px}
+.cmp .lb{position:absolute;bottom:clamp(18px,3vw,40px);font:400 clamp(30px,4.6vw,80px)/1 var(--disp);color:var(--white);text-shadow:0 2px 30px rgba(0,0,0,.25);letter-spacing:-.02em}
+.cmp .ll{left:clamp(18px,3vw,44px)}.cmp .lr{right:clamp(18px,3vw,44px);font-style:italic}
+.cmp .lb small{display:block;font:500 10px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;margin-bottom:10px;opacity:.85;font-style:normal}
+.cr .ft2{display:flex;justify-content:space-between;gap:20px;margin:18px var(--pad) 0;font:italic 400 16px/1.4 var(--note);color:var(--taupe);flex-wrap:wrap}
+@media(max-width:900px){.cr{padding:80px 0 60px}.cr .hdr .l,.cr .hdr p{grid-column:1/-1}.cr .hdr{gap:18px;margin-bottom:28px}.cr .hdr p{font-size:17px}.cmp{height:auto;aspect-ratio:1/1.05;margin:0 var(--pad)}.cmp .knob{width:58px;height:58px;margin:-29px 0 0 -29px}.cmp .lb{font-size:24px}.cmp .lb small{font-size:9px;margin-bottom:6px}.cr .ft2{font-size:14px}}
+</style>
+<section class="cr" aria-labelledby="crT">
+ <div class="wrap"><div class="hdr"><div class="l"><div class="eb" data-r><i>IV.</i><span data-t="crLabel"></span></div><h2 class="hd2" id="crT" data-h="crTitle"></h2></div><p data-r data-t="crSub"></p></div></div>
+ <div class="cmp" id="cmp" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+  <img src="img/concept_b.webp" alt="" loading="lazy" class="bef"><img src="img/concept_a.webp" alt="" loading="lazy" class="aft">
+  <span class="hdl"></span><span class="knob"><svg viewBox="0 0 34 12" fill="none" stroke="currentColor"><path d="M7 1 2 6l5 5M27 1l5 5-5 5M2 6h30"/></svg></span>
+  <span class="lb ll"><small>3D</small><span data-t="concept"></span></span><span class="lb lr"><small>2025</small><span data-t="realization"></span></span>
+ </div>
+ <div class="ft2"><span data-t="crCaption"></span><span data-t="drag"></span></div>
+</section>
+
+<style>
+.hz{position:relative}
+.hz .pin{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.hz .tr{display:flex;align-items:center;gap:clamp(30px,4vw,70px);padding:0 var(--pad);will-change:transform;width:max-content}
+.hz .bar{position:absolute;left:var(--pad);right:var(--pad);bottom:34px;display:flex;align-items:center;gap:22px;font:italic 400 16px/1 var(--num);color:var(--taupe)}
+.hz .bar .ln{flex:1;height:1px;background:rgba(64,55,47,.15);position:relative}.hz .bar .ln i{position:absolute;inset:0;background:var(--char);transform-origin:left;transform:scaleX(var(--hp,0))}
+.prj{background:var(--ivory)}
+.pi{width:min(560px,40vw);flex:none;padding-right:clamp(10px,3vw,60px)}
+.pi h2{font:400 clamp(44px,4.8vw,84px)/1 var(--disp);letter-spacing:-.03em;margin:26px 0 30px;color:var(--char)}
+.pi p{margin:0 0 34px;font:italic 400 clamp(19px,1.5vw,23px)/1.5 var(--note);color:var(--brown);max-width:420px}
+.pi .hint{display:flex;align-items:center;gap:14px;font:500 10.5px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--taupe)}
+.pi .hint i{width:60px;height:1px;background:currentColor;position:relative;overflow:hidden}.pi .hint i::after{content:"";position:absolute;inset:0;background:var(--char);animation:hint 2.2s var(--ease) infinite}
+@keyframes hint{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.pk{flex:none;display:block;position:relative;color:var(--char)}
+.pk .ph{height:var(--h,66vh);width:calc(var(--h,66vh)*var(--a,1.33))}
+.pk .ph img{width:118%;max-width:none;height:100%;margin-left:-9%;will-change:transform;transition:filter .8s}
+.pk .ph::after{content:"";position:absolute;inset:0;background:rgba(26,22,18,.14);opacity:0;transition:opacity .6s}
+.pk:hover .ph::after{opacity:1}
+.pk .no{position:absolute;top:-34px;left:0;font:italic 400 16px/1 var(--num);color:var(--brass)}
+.pk .nm{display:block;margin-top:16px;font:400 clamp(36px,3.8vw,68px)/1 var(--disp);letter-spacing:-.03em;color:var(--char);white-space:nowrap;transition:transform .8s var(--out),color .4s}.pk:hover .nm{transform:translateX(14px);color:var(--brass)}
+.pk:nth-child(odd) .nm{font-style:italic;color:var(--brown)}
+.pk .mt{position:absolute;right:0;top:-34px;font:500 10.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--taupe)}
+.pk.lo{align-self:flex-end;margin-bottom:7vh}.pk.hi{align-self:flex-start;margin-top:11vh}
+.pend{flex:none;width:min(520px,44vw);padding-left:clamp(10px,3vw,50px)}
+.pend h3{font:400 clamp(44px,4.8vw,84px)/1.02 var(--disp);letter-spacing:-.03em;margin:0 0 34px;color:var(--char)}
+.pmh{display:none}
+@media(max-width:900px){.hz{height:auto!important}.hz .pin{position:relative;height:auto;padding:0 0 10px;display:block}
+.pmh{display:block;padding-top:90px;padding-bottom:26px}.pmh h2{margin:18px 0 14px}.pmh p{margin:0;font:italic 400 18px/1.5 var(--note);color:var(--brown)}
+.hz .tr{transform:none!important;overflow-x:auto;scroll-snap-type:x mandatory;width:auto;padding:0 var(--pad) 30px;scroll-padding-left:var(--pad);gap:14px;align-items:flex-start;scrollbar-width:none}.hz .tr::-webkit-scrollbar{display:none}
+.hz .tr>*{scroll-snap-align:start}.pi,.pend{display:none}
+.pk,.pk.lo,.pk.hi{margin:0;align-self:flex-start;width:80vw;max-width:360px}.pk .ph{height:auto!important;width:100%!important;aspect-ratio:4/5}.pk .ph img{width:100%;margin:0;transform:none!important}
+.pk,.pk.lo,.pk.hi{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline}.pk .ph,.pk .nm{flex:0 0 100%}.pk .no{position:static;display:block;margin:0 0 14px}.pk .mt{position:static;display:block;margin:0 0 14px;font-size:9.5px;letter-spacing:.22em}.pk .nm{font-size:30px;margin-top:12px;white-space:normal}
+.hz .bar{display:none}
+.gal .tr{padding-top:90px}.gal figure{height:auto!important;width:84vw!important;aspect-ratio:4/5}.gal figure img{width:100%;height:100%;margin:0;transform:none!important}.gal .gi{display:block;width:80vw;padding-right:0}.gal .gi h2{font-size:44px}}
+</style>
+<section class="hz prj" id="projects">
+ <div class="pmh wrap" id="pmh"></div>
+ <div class="pin"><div class="tr" id="ptrack"></div><div class="bar"><span id="pcount">01</span><span class="ln"><i></i></span><span>09</span></div></div>
+</section>
+
+<style>
+.proc{padding:clamp(110px,12vw,190px) 0 clamp(60px,6vw,100px);background:var(--ivory)}
+.proc .hdr{margin-bottom:clamp(44px,5vw,70px)}.proc .hdr h2{margin-top:22px}
+.cards{position:relative}.cstage{display:contents}.cprog{display:none}
+.card{position:sticky;top:calc(100px + var(--i)*18px);height:min(78vh,760px);margin-bottom:6vh;transform-origin:center top}
+.card .cin{height:100%;display:grid;grid-template-columns:1.15fr 1fr;overflow:hidden;transform:scale(var(--cs,1));transition:transform .1s linear}
+.card .txt{padding:clamp(30px,4vw,70px);display:flex;flex-direction:column}
+.card .n{font:400 clamp(90px,9.5vw,170px)/.8 var(--num);letter-spacing:-.05em}
+.card .n i{font-size:.3em;font-style:italic;vertical-align:top;margin-left:.1em}
+.card h3{font:400 clamp(28px,2.6vw,44px)/1.08 var(--disp);letter-spacing:-.02em;margin:auto 0 22px}
+.card ul{list-style:none;margin:0;padding:0;column-count:2;column-gap:28px}
+.card li{padding:10px 0;border-top:1px solid currentColor;break-inside:avoid;font-size:14.5px;line-height:1.5}
+.card li:nth-child(n){border-color:color-mix(in srgb,currentColor 18%,transparent)}
+.card .ph{height:100%}
+.c0 .cin{background:var(--lime);color:var(--char)}.c0 .n{color:var(--brass)}
+.c1 .cin{background:var(--sand);color:var(--char)}.c1 h3{font-style:italic}.c1 .n{color:var(--white)}
+.c2 .cin{background:var(--brown);color:var(--ivory)}.c2 .n{color:var(--brass2)}
+.c3 .cin{background:var(--char);color:var(--ivory)}.c3 h3{font-style:italic;color:var(--brass2)}.c3 .n{color:var(--ivory)}
+@media(max-width:900px){.proc .hdr .eb,.proc .hdr h2{grid-column:1/-1}.card{height:auto;position:relative;top:0}.card .cin{grid-template-columns:1fr;transform:none}.card .ph{height:46vw;order:-1}.card ul{column-count:1}.card h3{margin-top:30px}}
+</style>
+<section class="proc" id="process">
+ <div class="wrap"><div class="hdr"><div class="eb" data-r><i>VI.</i><span data-t="processLabel"></span></div><h2 class="hd2" data-h="processTitle"></h2></div>
+ <div class="cards" id="cards"></div></div>
+</section>
+
+<style>
+.why{padding:clamp(100px,11vw,180px) 0 clamp(80px,9vw,140px);overflow:hidden}
+.why .hdr{margin-bottom:clamp(40px,5vw,70px)}.why .hdr h2{margin-top:22px}
+.bigs{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(64,55,47,.2);border-bottom:1px solid rgba(64,55,47,.2)}
+.big{padding:clamp(30px,3.4vw,50px) clamp(20px,3vw,50px) clamp(30px,3.4vw,46px) 0;display:grid;grid-template-columns:auto 1fr;gap:6px clamp(20px,2.6vw,40px);align-items:end}
+.big+.big{border-left:1px solid rgba(64,55,47,.2);padding-left:clamp(20px,3vw,50px)}
+.big .num{font:700 clamp(96px,11vw,176px)/.82 var(--num);letter-spacing:-.05em;background-size:cover;background-position:50% var(--bp,50%);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.big .num small{font-size:.4em;font-style:italic;font-weight:400}
+.big .up{display:block;font:italic 400 clamp(18px,1.4vw,21px)/1 var(--note);color:var(--brass);margin:0 0 8px 4px}
+.big .bt h3{font:400 clamp(21px,1.7vw,27px)/1.2 var(--disp);margin:0 0 10px;color:var(--char)}
+.big .bt p{margin:0;font:400 15px/1.6 var(--sans);color:var(--brown);max-width:340px}
+.big .mat{display:block;font:500 9.5px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--taupe);margin-top:16px}
+.wl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(10px,1vw,16px)}
+.wl>div{padding:34px 26px 14px 0;transition:background .5s}
+.wl>div+div{padding-left:26px;border-left:1px solid rgba(64,55,47,.12)}
+.wl .wh{all:unset;display:block;cursor:default}.wl .pl{display:none}.wl .k{font:italic 400 22px/1 var(--num);color:var(--brass);display:block;margin-bottom:18px}.gubar{display:none}
+.wl h3{font:400 clamp(19px,1.45vw,23px)/1.22 var(--disp);margin:0 0 10px;color:var(--char)}
+.wl>div:nth-child(even) h3{font-style:italic}
+.wl p{margin:0;font-size:14.5px}
+@media(max-width:1000px){.wl{grid-template-columns:1fr 1fr}.wl>div:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:760px){.bigs{grid-template-columns:1fr}.big{grid-template-columns:1fr;padding-right:0}.big .num{font-size:30vw!important}.big+.big{border-left:0;border-top:1px solid rgba(64,55,47,.2);padding-left:0}.big .num{font-size:28vw}.wl{grid-template-columns:1fr}.wl>div,.wl>div+div{padding:28px 0 10px;border-left:0;border-top:1px solid rgba(64,55,47,.12)}}
+</style>
+<section class="why" id="why">
+ <div class="wrap">
+  <div class="hdr"><div class="eb" data-r><i>VII.</i><span data-t="whyLabel"></span></div><h2 class="hd2" data-h="whyTitle"></h2></div>
+  <div class="bigs"><div class="big" data-r><div class="nw"><span class="up" id="up1"></span><div class="num" id="n20" style="background-image:url(img/alberta_05.webp)">20<small>%</small></div></div><div class="bt"><h3 id="w1h"></h3><p id="w1p"></p><span class="mat">Marble · Alberta iela</span></div></div>
+  <div class="big" data-r><div class="nw"><span class="up" id="up2"></span><div class="num" id="n80" style="background-image:url(img/marijas_07.webp)">80<small>%</small></div></div><div class="bt"><h3 id="w2h"></h3><p id="w2p"></p><span class="mat">Oak · Marijas iela</span></div></div></div>
+  <div class="wl" id="wlist"></div>
+ </div>
+</section>
+
+<style>
+.gu{background:var(--char);color:var(--ivory);padding:clamp(100px,11vw,170px) 0}
+.gu .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px}
+.gu .l{grid-column:1/5}.gu .l .eb{color:var(--sand)}
+.gu .l h2{font:400 clamp(38px,3.8vw,66px)/1.04 var(--disp);letter-spacing:-.025em;margin:24px 0 24px}
+.gu .l p{margin:0;font:italic 400 clamp(19px,1.5vw,23px)/1.5 var(--note);color:rgba(244,241,235,.72)}
+.gu ol{grid-column:6/13;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,70px) clamp(30px,4vw,60px)}
+.gu li .r{font:400 clamp(60px,6vw,104px)/1 var(--num);color:var(--brass2);display:block;margin-bottom:18px;font-style:italic}
+.gu li h3{font:400 clamp(22px,1.8vw,28px)/1.2 var(--disp);margin:0 0 12px;padding-top:16px;border-top:1px solid rgba(244,241,235,.18)}
+.gu li p{margin:0;font-size:14.5px;color:rgba(244,241,235,.75)}
+@media(max-width:900px){.gu .l,.gu ol{grid-column:1/-1}}@media(max-width:560px){.gu ol{grid-template-columns:1fr}}
+</style>
+<section class="gu dk" aria-labelledby="guT"><div class="wrap g"><div class="l"><div class="eb" data-r><i>VIII.</i><span data-t="guaranteeTitle"></span></div><h2 id="guT" data-h="guaranteeH"></h2><p data-r data-t="guaranteeIntro"></p></div><ol id="guar"></ol><div class="gubar" id="guBar" aria-hidden="true"></div></div></section>
+
+<style>
+.cost{background:var(--lime);padding:clamp(100px,11vw,170px) 0}
+.cost .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px}
+.cost .l{grid-column:1/5;position:sticky;top:130px;align-self:start}
+.cost .l h2{font:400 clamp(40px,4.4vw,78px)/1.02 var(--disp);letter-spacing:-.025em;margin:22px 0 22px;color:var(--char)}
+.cost .l p{margin:0 0 14px;font-size:15px}.cost .l small{display:block;margin:0 0 34px;font:italic 400 18px/1.4 var(--note);color:var(--taupe)}
+.cost .r{grid-column:6/13}
+.cost .lead{font:italic 400 clamp(22px,1.8vw,28px)/1.2 var(--note);color:var(--taupe);margin:0 0 18px}
+.cost ul{list-style:none;margin:0;padding:0;border-top:1px solid rgba(64,55,47,.2)}
+.cost li{display:grid;grid-template-columns:50px 1fr;align-items:baseline;padding:clamp(15px,1.5vw,22px) 0;border-bottom:1px solid rgba(64,55,47,.2);font:400 clamp(20px,1.8vw,30px)/1.2 var(--disp);letter-spacing:-.015em;color:var(--char);transition:padding .6s var(--out),color .4s}
+.cost li:nth-child(even){font-style:italic;color:var(--brown)}
+.cost li:hover{padding-left:20px;color:var(--brass)}
+.cost li i{font:italic 400 16px/1 var(--num);color:var(--brass)}
+@media(max-width:900px){.cost .l,.cost .r{grid-column:1/-1;position:relative;top:0}}
+</style>
+<section class="cost" aria-labelledby="costT"><div class="wrap g"><div class="l"><div class="eb" data-r><i>IX.</i><span data-t="costCta"></span></div><h2 id="costT" data-h="costTitle"></h2><p data-r data-t="costIntro"></p><small data-r data-t="costNote"></small><a href="#contact" class="btn solid mag" data-r><span data-t="costCta"></span><span class="ar"></span></a></div><div class="r"><p class="lead" data-r data-t="costLead"></p><ul id="costF"></ul></div></div></section>
+
+<style>
+.rev{padding:clamp(110px,13vw,210px) 0;position:relative;overflow:hidden}
+.rev .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px;align-items:start}
+.rev .ph{grid-column:9/13;grid-row:1/3;aspect-ratio:3/4;margin-top:clamp(40px,6vw,120px)}
+.rev .q{grid-column:1/9;grid-row:1;position:relative}
+.rev .mk{display:block;font:400 clamp(90px,8vw,130px)/.7 var(--num);color:var(--brass);opacity:.55;margin:clamp(30px,3vw,46px) 0 0 -.04em;height:.45em;pointer-events:none}
+.rev .lead{font:400 clamp(36px,4vw,70px)/1.06 var(--disp);letter-spacing:-.03em;color:var(--char);margin:clamp(18px,2vw,28px) 0 clamp(40px,4vw,60px);position:relative}
+.rev .full{grid-column:3/9;grid-row:2;font:italic 400 clamp(20px,1.6vw,25px)/1.55 var(--note);color:var(--brown);margin:0}
+.rev cite{grid-column:3/9;display:flex;align-items:center;gap:16px;margin-top:34px;font:500 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;font-style:normal;color:var(--char)}
+.rev cite::before{content:"";width:50px;height:1px;background:var(--brass)}
+@media(max-width:900px){.rev .q,.rev .full,.rev cite{grid-column:1/-1;grid-row:auto}.rev .ph{grid-column:4/13;grid-row:auto;margin:0}}
+</style>
+<section class="rev" id="reviews">
+ <div class="wrap g">
+  <div class="q"><div class="eb" data-r><i>X.</i><span data-t="reviewsLabel"></span></div><span class="mk" aria-hidden="true">“</span><p class="lead" data-sw="quoteLead"></p></div>
+  <figure class="ph par" style="margin:0"><img src="img/s/garupe_07.webp" srcset="img/s/garupe_07.webp 900w, img/garupe_07.webp 1800w" sizes="(max-width:900px) 70vw, 30vw" alt="Staircase with brass railing, private house in Garupe" loading="lazy"></figure>
+  <p class="full" id="qfull" data-r></p>
+  <cite data-r data-t="quoteName"></cite>
+ </div>
+</section>
+
+<style>
+.fc{position:relative;height:220vh;background:var(--ivory)}
+.fc .pin{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
+.fc .img{position:absolute;inset:0;clip-path:circle(var(--cr,9%) at 50% 50%);will-change:clip-path}
+.fc .img img{width:100%;height:100%;object-fit:cover;transform:scale(var(--cs,1.25))}
+.fc .img::after{content:"";position:absolute;inset:0;background:rgba(26,22,18,.38)}
+.fc .c{position:relative;z-index:2;text-align:center;padding:0 var(--pad);max-width:1200px;color:var(--fcc,var(--char));transition:color .6s}
+.fc h2{font:400 clamp(40px,5.4vw,96px)/1 var(--disp);letter-spacing:-.03em;margin:0 0 30px;text-wrap:balance}
+.fc.lit h2 em{color:var(--brass2)}
+.fc p{max-width:560px;margin:0 auto 40px;font:italic 400 clamp(20px,1.6vw,25px)/1.5 var(--note);opacity:var(--fco,0);transition:opacity .6s}
+.fc .btn{opacity:var(--fco,0);transition:opacity .6s,color .6s}
+.fc.lit{--fcc:var(--white);--fco:1}
+</style>
+<section class="fc" id="fc" aria-labelledby="ctaT"><div class="pin"><div class="img"><img src="img/s/alberta_08.webp" srcset="img/s/alberta_08.webp 900w, img/alberta_08.webp 1800w" sizes="100vw" alt="" loading="lazy"></div>
+ <div class="c"><h2 id="ctaT" data-h="ctaTitle"></h2><p data-t="ctaSub"></p><a href="#contact" class="btn light mag"><span data-t="ctaBtn"></span><span class="ar"></span></a></div></div></section>
+
+<style>
+.ct{padding:clamp(110px,12vw,190px) 0;background:var(--white)}
+.ct .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px}
+.ct .info{grid-column:1/6}.ct .info h2{margin:22px 0 50px}
+.ct .big2{display:block;font:400 clamp(26px,2.6vw,46px)/1.15 var(--disp);color:var(--char);letter-spacing:-.015em;width:max-content;max-width:100%;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .7s var(--out)}
+.ct .big2:hover{background-size:100% 1px}.ct .big2.it{font-style:italic;color:var(--brass)}
+.ct dl{margin:40px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.ct dt{font:500 10.5px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--taupe);margin-bottom:10px}
+.ct dd{margin:0;font:italic 400 22px/1.3 var(--note);color:var(--char)}
+.ct .soc{display:flex;gap:22px;margin-top:44px;flex-wrap:wrap}
+.ct .resp{margin-top:30px;font-size:13.5px;color:var(--taupe);display:flex;align-items:center;gap:10px}
+.ct .resp::before{content:"";width:7px;height:7px;border-radius:50%;background:#8a9a6b;box-shadow:0 0 0 4px rgba(138,154,107,.2)}
+form{grid-column:7/13;display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;align-content:start}
+.fl{position:relative;grid-column:span 2}.fl.h{grid-column:span 1}
+.fl input,.fl textarea{width:100%;border:0;border-bottom:1px solid rgba(64,55,47,.28);background:transparent;padding:34px 0 12px;font:400 22px/1.3 var(--disp);color:var(--char);border-radius:0;resize:vertical}
+.fl textarea{min-height:140px;font-size:20px}
+.fl::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--brass);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--out)}
+.fl:focus-within::after{transform:scaleX(1)}
+.fl input:focus,.fl textarea:focus{outline:none}
+.fl label{position:absolute;left:0;top:36px;font:italic 400 20px/1 var(--note);color:var(--taupe);pointer-events:none;transition:transform .5s var(--out),font-size .5s,letter-spacing .5s;transform-origin:left}
+.fl input:focus+label,.fl input:not(:placeholder-shown)+label,.fl textarea:focus+label,.fl textarea:not(:placeholder-shown)+label{transform:translateY(-26px);font:500 10.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase}
+form .act{grid-column:span 2;margin-top:30px}
+.msg{grid-column:span 2;font-size:14.5px}.msg.err{color:#8b3a2b;margin-top:10px}
+.msg.ok{background:var(--ivory);padding:24px 26px;border-left:2px solid var(--brass);color:var(--char);margin-top:14px}
+.msg pre{white-space:pre-wrap;font:400 13.5px/1.6 var(--sans);margin:14px 0;color:var(--brown)}
+@media(max-width:900px){.ct .info,form{grid-column:1/-1}}@media(max-width:560px){.fl.h{grid-column:span 2}.ct dl{grid-template-columns:1fr}}
+</style>
+<section class="ct" id="contact"><div class="wrap g">
+ <div class="info"><div class="eb" data-r><i>XI.</i><span data-t="contactLabel"></span></div><h2 class="hd2" data-h="contactTitle"></h2>
+  <a class="big2" href="tel:+37129680256" data-r>+371 29680256</a><a class="big2 it" href="mailto:siainterial@gmail.com" data-r>siainterial@gmail.com</a>
+  <dl data-r><div><dt id="dtC"></dt><dd data-t="contactName"></dd></div><div><dt id="dtS"></dt><dd data-t="city"></dd></div></dl>
+  <div class="resp" data-t="respond"></div>
+  <div class="soc"><a class="ul" href="https://www.instagram.com/interial_interiordesign/" target="_blank" rel="noopener">Instagram</a><a class="ul" href="https://www.facebook.com/sia.interial/" target="_blank" rel="noopener">Facebook</a><a class="ul" href="https://www.pinterest.com/interial_interiordesign" target="_blank" rel="noopener">Pinterest</a><a class="ul" href="https://www.linkedin.com/in/artyom-nikolayev-00313a179/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+ <form id="form" novalidate>
+  <div class="fl h"><input id="fN" placeholder=" " autocomplete="name"><label for="fN" data-t="fName"></label></div>
+  <div class="fl h"><input id="fP" type="tel" placeholder=" " autocomplete="tel"><label for="fP" data-t="fPhone"></label></div>
+  <div class="fl"><input id="fE" type="email" placeholder=" " autocomplete="email"><label for="fE" data-t="fEmail"></label></div>
+  <div class="fl"><textarea id="fM" placeholder=" " rows="4"></textarea><label for="fM" data-t="fMsg"></label></div>
+  <div class="act"><button type="submit" class="btn solid mag"><span data-t="send"></span><span class="ar"></span></button></div>
+  <div class="msg" id="fmsg" role="status" aria-live="polite"></div>
+ </form>
+</div></section>
+</main>
+
+<style>
+#proj{display:none}body.pview #proj{display:block}body.pview #home{display:none}
+.po{position:relative;height:100svh;min-height:620px;background:var(--ivory)}
+.po .fr{position:absolute;inset:0;overflow:hidden;clip-path:inset(var(--ci,0px) var(--ci,0px) var(--ci,0px) var(--ci,0px) round var(--cr,0px))}
+.po .fr img{width:100%;height:100%;object-fit:cover;transform:scale(var(--hs,1.12));transition:transform 2.4s var(--out)}
+.po.in .fr img{--hs:1.02}
+.po .fr::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(26,22,18,.66),rgba(26,22,18,.08) 55%,rgba(26,22,18,.22))}
+.po .c{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(50px,8vh,100px);color:var(--white);z-index:2;transform:translateY(var(--hy,0));opacity:var(--ho,1)}
+.po .eb{color:rgba(250,249,246,.85)}.po .eb i{color:var(--brass2)}
+.po h1{font:400 clamp(60px,10vw,190px)/.92 var(--disp);letter-spacing:-.04em;margin:20px 0 0}
+.po h1 em{color:var(--brass2)}
+.po .bk{position:absolute;top:110px;left:var(--pad);z-index:2;color:var(--white)}
+.pa{padding:clamp(100px,11vw,180px) 0 clamp(60px,6vw,100px)}
+.pa .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px}
+.pa .eb{grid-column:1/4;align-self:start;padding-top:14px}
+.pa .ld{grid-column:4/13;font:400 clamp(28px,2.9vw,50px)/1.22 var(--disp);letter-spacing:-.015em;color:var(--char);margin:0 0 clamp(60px,7vw,110px)}
+.pa .meta{grid-column:1/4}
+.pa .meta div{padding:16px 0;border-top:1px solid rgba(64,55,47,.16)}
+.pa .meta dt{font:500 10.5px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--taupe);margin-bottom:8px}
+.pa .meta dd{margin:0;font:400 24px/1.2 var(--disp);color:var(--char)}
+.pa .meta dd.n{font:400 40px/1 var(--num)}
+.pa .rs{grid-column:4/10;columns:2;column-gap:40px}
+.pa .rs p{margin:0 0 18px;break-inside:avoid;font-size:15.5px}
+
+.pa .dt{grid-column:10/13}
+.pa .dt h4{font:italic 400 22px/1 var(--note);color:var(--taupe);margin:0 0 14px;font-weight:400}
+.pa .dt ul{list-style:none;margin:0;padding:0}
+.pa .dt li{padding:12px 0;border-top:1px solid rgba(64,55,47,.14);font:400 19px/1.3 var(--disp);color:var(--char)}
+.pa .dt li:nth-child(even){font-style:italic}
+.gal{background:#2F2924}
+.gal .tr{gap:clamp(16px,1.6vw,28px)}
+.gal figure{margin:0;flex:none;height:72vh;width:calc(72vh*var(--a));cursor:zoom-in;overflow:hidden;position:relative}
+.gal figure img{height:100%;width:118%;max-width:none;margin-left:-9%;object-fit:cover;will-change:transform}
+.gal figure figcaption{position:absolute;left:14px;bottom:12px;font:italic 400 15px/1 var(--num);color:rgba(250,249,246,.85)}
+.gal .gi{flex:none;width:min(440px,36vw);color:var(--ivory);padding-right:40px}
+.gal .gi h2{font:400 clamp(48px,5vw,92px)/1 var(--disp);letter-spacing:-.03em;margin:22px 0 20px}
+.gal .gi h2 em{color:var(--brass2)}
+.gal .gi p{font:italic 400 20px/1.4 var(--note);color:rgba(244,241,235,.7);margin:0}
+.gal .bar{color:rgba(244,241,235,.6)}.gal .bar .ln{background:rgba(244,241,235,.15)}.gal .bar .ln i{background:var(--brass2)}
+.gal .eb{color:var(--sand)}
+.nx{display:block;position:relative;height:100vh;overflow:hidden;color:var(--white);background:var(--char)}
+.nx .ph{position:absolute;inset:0}
+.nx img{transform:scale(1.08);transition:transform 2s var(--out)}
+.nx:hover img{transform:scale(1.01)}
+.nx::after{content:"";position:absolute;inset:0;background:rgba(26,22,18,.4)}
+.nx .c{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 var(--pad)}
+.nx .c span{font:500 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;opacity:.85}
+.nx .c b{font:400 clamp(64px,12vw,230px)/.95 var(--disp);letter-spacing:-.04em;margin-top:20px;font-weight:400}
+.nx .c i{font:italic 400 20px/1 var(--note);margin-top:22px}
+.pn{display:flex;justify-content:space-between;gap:20px;padding:26px var(--pad);flex-wrap:wrap;align-items:center;background:var(--ivory)}
+@media(max-width:900px){.pa .eb,.pa .ld,.pa .meta,.pa .rs,.pa .dt{grid-column:1/-1}.pa .rs{columns:1}.po .bk{display:none}}
+</style>
+<main id="proj"></main>
+
+<style>
+.ftr{background:var(--char);color:rgba(244,241,235,.75);padding:clamp(90px,10vw,150px) 0 30px;overflow:hidden}
+.ftr .g{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;padding-bottom:clamp(60px,8vw,120px)}
+.ftr h4{font:italic 400 20px/1 var(--note);color:var(--brass2);margin:0 0 20px;font-weight:400}
+.ftr .g a:not(.btn),.ftr .g div>span{display:block;padding:5px 0;font-size:14.5px}.ftr .g a:not(.btn):hover{color:var(--ivory)}
+.ftr .ttl{font:400 clamp(32px,3.2vw,54px)/1.08 var(--disp);color:var(--ivory);margin:0 0 34px;max-width:520px;letter-spacing:-.02em}
+.ftr .ttl em{color:var(--brass2)}
+.ftr .wm{display:flex;justify-content:space-between;font:200 clamp(60px,16.4vw,300px)/.8 var(--sans);color:rgba(244,241,235,.92);margin:0 0 34px;overflow:hidden}
+.ftr .wm span{display:inline-block;transform:translateY(105%);transition:transform 1.4s var(--out) calc(var(--d)*70ms)}
+.ftr .wm.in span{transform:none}
+.ftr .cr2{font:italic 400 14px/1 var(--note);letter-spacing:.02em;color:rgba(244,241,235,.55)}
+.ftr .bt{display:flex;justify-content:space-between;gap:20px;font-size:12px;border-top:1px solid rgba(244,241,235,.12);padding-top:24px;flex-wrap:wrap;letter-spacing:.06em}
+@media(max-width:900px){.ftr .g{grid-template-columns:1fr 1fr}.ftr .g>div:first-child{grid-column:1/-1}}
+</style>
+<footer class="ftr dk"><div class="wrap">
+ <div class="g"><div><p class="ttl" data-h="allProjectsCta"></p><a href="#contact" class="btn light mag"><span data-t="ctaBtn"></span><span class="ar"></span></a></div>
+  <div><h4 data-t="menu"></h4><div id="fnav"></div></div>
+  <div><h4 data-t="contactLabel"></h4><a href="tel:+37129680256">+371 29680256</a><a href="mailto:siainterial@gmail.com">siainterial@gmail.com</a><span data-t="city"></span></div>
+  <div><h4 data-t="follow"></h4><a href="https://www.instagram.com/interial_interiordesign/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/sia.interial/" target="_blank" rel="noopener">Facebook</a><a href="https://www.pinterest.com/interial_interiordesign" target="_blank" rel="noopener">Pinterest</a><a href="https://www.linkedin.com/in/artyom-nikolayev-00313a179/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+ <div class="wm" id="fwm" aria-hidden="true"></div>
+ <div class="bt"><span>© 2026 INTERIAL · Riga, Latvia</span><span class="cr2">Redesign concept · Designed by Marta</span><span data-t="rights"></span></div>
+</div></footer>
+
+<style>
+.lbx{position:fixed;inset:0;z-index:80;background:rgba(22,20,18,.97);display:grid;grid-template-rows:auto 1fr auto;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s;color:var(--ivory)}
+.lbx.open{opacity:1;visibility:visible}
+.lbx .bar2{display:flex;justify-content:space-between;align-items:center;padding:18px var(--pad);font:italic 400 18px/1 var(--num)}
+.lbx .stg{position:relative;display:grid;place-items:center;padding:0 clamp(10px,6vw,110px);overflow:hidden}
+.lbx .stg img{max-width:100%;max-height:calc(100svh - 150px);object-fit:contain;transition:opacity .35s,transform .6s var(--out)}.lbx .stg img.sw2{opacity:0;transform:scale(.985)}
+.lbx .nv{position:absolute;top:50%;transform:translateY(-50%);width:58px;height:58px;border:1px solid rgba(244,241,235,.3);border-radius:50%;display:grid;place-items:center}
+.lbx .nv:hover{background:rgba(244,241,235,.1)}.lbx .pv2{left:clamp(8px,2vw,30px)}.lbx .nt{right:clamp(8px,2vw,30px)}
+.lbx .x{min-width:44px;min-height:44px;font:500 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase}
+.cu{position:fixed;inset:0;z-index:90;pointer-events:none;display:grid;place-items:center;background:var(--brown);color:var(--ivory);clip-path:inset(100% 0 0 0)}
+.cu.cover{clip-path:inset(0);transition:clip-path .8s var(--ease)}.cu.leave{clip-path:inset(0 0 100% 0);transition:clip-path .9s var(--ease)}
+.cu b{font:italic 400 clamp(48px,8vw,140px)/1 var(--disp);font-weight:400;opacity:0;transform:translateY(30px);transition:opacity .6s .2s,transform .8s var(--out) .2s}
+.cu.cover b{opacity:1;transform:none}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--char);color:var(--ivory);padding:12px 22px;border-radius:40px;font-size:13px;z-index:95;transition:all .4s var(--out)}.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<div class="lbx" id="lb" role="dialog" aria-modal="true" aria-label="Gallery"><div class="bar2"><span id="lbc"></span><button class="x" id="lbx" data-t="close"></button></div>
+ <div class="stg"><img id="lbi" alt=""><button class="nv pv2" id="lbp" aria-label="Previous image"><svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor"><path d="M6 1 1 6l5 5M1 6h17"/></svg></button><button class="nv nt" id="lbn" aria-label="Next image"><svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor"><path d="m12 1 5 5-5 5M17 6H0"/></svg></button></div><div style="height:24px"></div></div>
+<div class="cu" id="cu" aria-hidden="true"><b id="cuT"></b></div>
+<div class="toast" id="toast" role="status"></div>
+
+<style>
+/* ===== CALM SCALE — restrained, elegant proportions ===== */
+@media(min-width:901px){
+.wrap{max-width:1280px}
+.hd2{font-size:clamp(30px,3.1vw,50px);line-height:1.1}
+.std,.svc,.proc,.why,.gu,.cost,.rev,.ct,.figs{padding-top:clamp(70px,7.5vw,120px);padding-bottom:clamp(70px,7.5vw,120px)}
+.std .top{margin-bottom:clamp(40px,4vw,64px);padding-bottom:clamp(28px,3vw,44px)}
+.stmt{font-size:clamp(17px,1.3vw,21px)}
+.std .pics{grid-column:2/6;padding-bottom:50px}.std .im1{aspect-ratio:4/4.2}.std .im2{width:42%;right:-14%}
+.fb{grid-column:7/12}.fb .nm{font-size:clamp(34px,3vw,50px)}.fb .lead{font-size:clamp(17px,1.25vw,20px);margin:26px 0}
+.facts dd{font-size:15.5px}.fb .body p{font-size:14.5px}
+.mq{padding:clamp(20px,2.2vw,32px) 0}.mq .t{font-size:clamp(22px,2.2vw,36px)}
+.figs .g{margin-top:clamp(34px,3.6vw,56px)}.fg{padding-top:26px}.fg:nth-child(even){margin-top:clamp(18px,2.4vw,40px)}
+.od{font-size:clamp(46px,4.6vw,78px)}.fg p{font-size:clamp(15px,1.1vw,17px);margin-top:14px}
+.svc .frame{aspect-ratio:4/3;max-width:440px}.svc .side p{margin-bottom:24px}.sl h3{font-size:clamp(20px,1.6vw,26px)}.sl .sh{font-size:14.5px}
+.cr{padding:clamp(70px,7.5vw,120px) 0}
+.cr .hdr{max-width:1280px;margin-left:auto;margin-right:auto}
+.cmp{max-width:min(1100px,calc(100% - 2*var(--pad)));margin:0 auto;height:auto;aspect-ratio:16/9.6;max-height:66vh}
+.cmp .lb{font-size:clamp(22px,2.2vw,36px)}.cmp .knob{width:74px;height:74px;margin:-37px 0 0 -37px}
+.cr .ft2{max-width:1100px;margin:16px auto 0;padding:0 2px}
+.pk .ph{height:calc(var(--h,56vh)*.8)}.pk .ph{width:calc(var(--h,56vh)*.8*var(--a,1.33))}
+.pk .nm{font-size:clamp(26px,2.4vw,40px)}.pi{width:min(440px,34vw)}.pi h2{font-size:clamp(36px,3.4vw,58px)}.pi p{font-size:clamp(17px,1.25vw,20px)}
+.pend h3{font-size:clamp(32px,3vw,52px)}
+.card{height:min(62vh,560px)}.card .n{font-size:clamp(70px,6.4vw,112px)}.card h3{font-size:clamp(24px,2vw,34px)}.card .txt{padding:clamp(26px,3vw,48px)}.card li{font-size:14px;padding:8px 0}
+.big .num{font-size:clamp(78px,7.4vw,128px)}.big .bt h3{font-size:clamp(19px,1.5vw,24px)}
+.gu .l h2{font-size:clamp(32px,3vw,50px)}.gu li .r{font-size:clamp(40px,3.6vw,60px)}.gu li h3{font-size:clamp(19px,1.5vw,23px)}
+.cost .l h2{font-size:clamp(30px,2.9vw,48px)}.cost li{font-size:clamp(18px,1.5vw,24px)}
+.rev .lead{font-size:clamp(30px,3vw,52px)}.rev .full{font-size:clamp(17px,1.3vw,20px)}.rev .ph{grid-column:8/13;aspect-ratio:4/5;margin-top:clamp(30px,3.6vw,64px)}.rev .q{grid-column:1/8}.rev .full,.rev cite{grid-column:2/8}.rev .mk{font-size:clamp(70px,6vw,100px)}
+.fc h2{font-size:clamp(34px,4vw,68px)}.fc p{font-size:clamp(17px,1.3vw,21px)}
+.ct .big2{font-size:clamp(22px,2vw,34px)}
+.ftr .ttl{font-size:clamp(26px,2.4vw,40px)}.ftr .wm{font-size:clamp(56px,11.5vw,190px)}
+.hero h1{font-size:clamp(40px,5.2vw,92px)}
+.po h1{font-size:clamp(48px,6.4vw,112px)}.pa .ld{font-size:clamp(22px,2vw,34px)}
+.gal figure{height:60vh;width:calc(60vh*var(--a))}.gal .gi h2{font-size:clamp(38px,3.6vw,64px)}
+.nx{height:78vh}.nx .c b{font-size:clamp(48px,7vw,124px)}
+/* studio — editorial composition */
+.std .g{align-items:start}
+.std .pics{grid-column:1/7;padding:0 13% 90px 0;top:100px}
+.std .pics::before{content:"";position:absolute;left:-26px;top:-26px;width:58%;height:62%;border:1px solid rgba(155,142,128,.42);z-index:0;pointer-events:none}
+.std .im1{aspect-ratio:4/4.75;position:relative;z-index:1}
+.std .im1 .cap{position:absolute;left:-30px;bottom:0;transform:rotate(-90deg);transform-origin:0 0;translate:0 0;margin:0;white-space:nowrap;display:flex;gap:16px;font:500 10px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--taupe)}
+.std .im2{width:44%;right:0;bottom:0;border:10px solid var(--ivory);box-shadow:0 30px 60px -30px rgba(38,37,34,.35)}
+.std .pics .tag{position:absolute;right:calc(44% + 22px);bottom:26px;z-index:3;font:italic 400 15px/1.3 var(--note);color:var(--taupe);text-align:right}
+.std .pics .tag b{display:block;font:500 9.5px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--brass);margin-bottom:8px;font-style:normal}
+.fb{grid-column:7/13;padding-left:clamp(24px,3.4vw,64px);padding-top:30px}
+}
+</style>
+<style>
+/* ===== MOBILE REFINEMENT ===== */
+@media(max-width:900px){
+.card{position:relative;top:0}
+.cards{height:calc(100svh + 3*65svh)}
+.cstage{display:block;position:sticky;top:max(84px,calc(50svh - 330px));overflow:hidden;margin:0 calc(var(--pad)*-1);padding:0 var(--pad)}
+.card{position:absolute;left:var(--pad);right:var(--pad);top:0;width:auto;max-width:none;margin:0;will-change:transform;box-shadow:-18px 0 40px -24px rgba(38,37,34,.35)}
+.card.c0{position:relative;left:0;right:0;box-shadow:none}
+.card .cin{transform-origin:left center;transition:none}
+.cprog{display:flex;position:relative;align-items:center;gap:14px;font:italic 400 15px/1 var(--num);color:var(--taupe);margin-top:18px}
+.cprog b{font-weight:400;color:var(--brass);min-width:1.4em}
+.cprog .bar{flex:1;height:1px;background:rgba(64,55,47,.16);position:relative;overflow:hidden}
+.cprog .bar i{position:absolute;inset:0;background:var(--brass);transform-origin:left;transform:scaleX(.25)}
+.card .cin{grid-template-columns:1fr;height:100%}.card .ph{height:auto;aspect-ratio:16/10;order:-1}
+.card .txt{padding:20px 20px 22px}.card .n{font-size:60px}.card h3{font-size:23px;margin:14px 0 12px}.card ul{column-count:1}.card li{font-size:13.5px;padding:7px 0}
+.fc{height:auto}.fc .pin{position:relative;height:min(80svh,700px)}
+}
+@media(max-width:600px){
+.std,.svc,.proc,.why,.gu,.cost,.rev,.ct,.figs{padding-top:64px!important;padding-bottom:64px!important}
+.cr{padding:64px 0 48px!important}.pmh{padding-top:64px}
+.hd2{font-size:31px}
+.std .top{margin-bottom:34px;padding-bottom:26px;gap:18px}.stmt{font-size:17px}
+.std .pics{margin-right:14%;padding-bottom:24px}.std .im1{aspect-ratio:4/3.4}
+.fb .nm{font-size:38px}.fb .lead{font-size:17.5px;margin:22px 0}
+.facts{grid-template-columns:repeat(3,minmax(0,1fr))!important}.facts>div{padding:14px 10px 14px 0!important;border-top:0!important}.facts>div+div{padding-left:10px!important;border-left:1px solid rgba(64,55,47,.12)!important}
+.facts dt{font-size:8.5px;letter-spacing:.18em;margin-bottom:8px}.facts dd{font-size:13.5px}
+.fb .body{display:none}.fb .close{margin-top:0;border-top:0;padding-top:20px}.fb .close .sg{font-size:24px}
+.mq{padding:18px 0}.mq .t{font-size:24px}.mq .t.o{margin-top:12px}
+.figs .g{margin-top:30px}.fg{padding:20px 12px 4px}.od{font-size:58px}.fg p{font-size:15px;margin-top:10px}
+.svc .side h2{margin:14px 0 10px}
+.big{padding:20px 12px 20px 0!important;grid-template-columns:1fr!important}.big+.big{padding-left:12px!important;border-left:1px solid rgba(64,55,47,.2)!important;border-top:0!important}
+.bigs{grid-template-columns:1fr 1fr!important}.big .num{font-size:21vw!important}.big .up{font-size:15px}.big .bt h3{font-size:17px;margin-bottom:6px}.big .bt p{font-size:13px}.big .mat{display:none}
+.wl{grid-template-columns:1fr 1fr!important;margin-top:0}.wl>div,.wl>div+div{padding:18px 10px 14px 0!important;border-left:0!important;border-top:1px solid rgba(64,55,47,.12)!important}.wl>div:nth-child(even){padding-left:12px!important;border-left:1px solid rgba(64,55,47,.12)!important}
+.wl .k{font-size:16px;margin-bottom:8px}.wl h3{font-size:16px;margin-bottom:6px}.wl p{font-size:12.5px;line-height:1.55}
+.why .hdr{margin-bottom:26px}
+.gu .l h2{font-size:34px;margin:14px 0}.gu ol{grid-template-columns:1fr 1fr!important;gap:22px 16px;margin-top:10px}.gu li .r{font-size:34px;margin-bottom:6px}.gu li h3{font-size:16px;padding-top:10px}.gu li p{font-size:12.5px}
+.cost .l h2{font-size:31px;margin:14px 0}.cost .l small{margin-bottom:20px}.cost .r{margin-top:24px}.cost li{font-size:17px;padding:11px 0;grid-template-columns:34px 1fr}
+.rev .ph{display:none}.rev .lead{font-size:31px;margin:10px 0 22px}.rev .mk{font-size:70px;margin-top:20px}.rev .full{font-size:16.5px}.rev cite{margin-top:22px}
+.fc h2{font-size:34px}.fc p{font-size:17px;margin-bottom:26px}
+.ct .info h2{margin:14px 0 26px}.ct .big2{font-size:22px}.ct dl{margin-top:22px;grid-template-columns:1fr 1fr}.ct .soc{margin-top:24px;gap:14px}form{margin-top:20px}.fl input{font-size:19px;padding-top:28px}.fl label{top:30px;font-size:17px}
+.ftr{padding:54px 0 24px}.ftr .g{grid-template-columns:1fr!important;gap:26px;padding-bottom:34px}.ftr .ttl{font-size:28px;margin-bottom:22px}
+.ftr .g>div:nth-child(2){display:none}.ftr .g>div:nth-child(3),.ftr .g>div:nth-child(4){display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline}
+.ftr .g>div:nth-child(3) h4,.ftr .g>div:nth-child(4) h4{width:100%;margin-bottom:6px;font-size:17px}.ftr .g a:not(.btn),.ftr .g div>span{padding:2px 0;font-size:13.5px}
+.ftr .wm{font-size:14vw;margin-bottom:22px;overflow:visible;justify-content:space-between;padding-right:2px}.ftr .bt{flex-direction:column;gap:8px;align-items:flex-start;font-size:11px;padding-top:18px}
+.pa{padding:60px 0 40px}.pa .ld{font-size:23px;margin-bottom:34px}.pa .meta{display:grid;grid-template-columns:repeat(3,1fr);gap:0 10px}.pa .meta div{padding:12px 0}.pa .meta dd{font-size:17px}.pa .meta dd.n{font-size:24px}.pa .rs p{font-size:15px}.pa .dt li{font-size:16px;padding:9px 0}
+.po h1{font-size:52px}.nx{height:70vh}.nx .c b{font-size:52px}
+}
+</style>
+<style>
+/* ===== MOBILE TEXT BLOCKS — lighter presentation ===== */
+@media(max-width:900px){
+.wl{grid-template-columns:1fr!important;margin-top:8px;border-bottom:1px solid rgba(64,55,47,.14)}
+.wl>div:nth-child(n){padding:0!important;border:0!important;border-top:1px solid rgba(64,55,47,.14)!important;background:none!important}
+.wl>div:first-child{border-top:0!important}.wl .wh{display:grid;grid-template-columns:40px 1fr 22px;align-items:center;width:100%;padding:18px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.wl .k{margin:0;font-size:15px}
+.wl h3{margin:0!important;font-size:18px!important;line-height:1.25}
+.wl .pl{display:block;position:relative;width:22px;height:22px;border:1px solid rgba(64,55,47,.25);border-radius:50%}
+.wl .pl::before,.wl .pl::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:1px;background:var(--brass);transform:translate(-50%,-50%);transition:transform .45s var(--out)}
+.wl .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
+.wl .open .pl::after{transform:translate(-50%,-50%) rotate(0deg)}
+.wl .ex{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--out)}
+.wl .open .ex{grid-template-rows:1fr}
+.wl .ex p{overflow:hidden;min-height:0;margin:0;padding:0 22px 0 40px;font-size:14px!important;line-height:1.6;opacity:0;transition:opacity .4s,padding .55s var(--out)}
+.wl .open .ex p{opacity:1;padding-bottom:20px}
+.gu ol{display:flex!important;gap:12px!important;overflow-x:auto;scroll-snap-type:x mandatory;margin:26px calc(var(--pad)*-1) 0;padding:0 var(--pad);scroll-padding-left:var(--pad);scrollbar-width:none}
+.gu ol::-webkit-scrollbar{display:none}
+.gu li{flex:0 0 74%;scroll-snap-align:start;border:1px solid rgba(244,241,235,.14);padding:24px 22px 26px;display:flex;flex-direction:column;min-height:250px}
+.gu li .r{font-size:44px!important;margin-bottom:auto!important;padding-bottom:28px}
+.gu li h3{font-size:19px!important;padding-top:14px!important;margin-bottom:10px}
+.gu li p{font-size:13.5px!important;line-height:1.6}
+.gubar{display:flex;gap:6px;margin-top:20px;grid-column:1/-1}
+.gubar i{flex:1;height:1px;background:rgba(244,241,235,.18);transition:background .4s}
+.gubar i.on{background:var(--brass2)}
+.cost li{font-size:17px!important}
+}
+</style>
+<script type="application/json" id="data">{"ui":{"en":{"nav":["Studio","Services","Projects","Process","Reviews","Contacts"],"navCta":"Start your project","menu":"Menu","close":"Close","heroEyebrow":"Interior design studio in Riga","heroTitle":"Interiors *designed* around the way you **live**.","heroSub":"INTERIAL is an interior design studio in Riga, creating thoughtful, timeless spaces — from the first concept to the completed interior.","heroCta1":"Explore our projects","heroCta2":"Discuss your project","scroll":"Scroll","heroCaption":"Private house in Bergi · 230 m²","studioLabel":"The studio","studioTitle":"Design is not just how a space *looks*. It is how it **feels**.","about":["My name is Artem Nikolaev and I believe that an interior is a reflection of a person’s personality, habits, and lifestyle. That is why I create not only visually appealing spaces, but truly thoughtful and functional interiors where comfort is combined with aesthetics and attention to detail.","I professionally design apartments, private houses and commercial facilities in Riga and abroad. In my work, I carefully consider the architecture of the space, the client’s lifestyle, and the specific objectives of each project. I rely on professional education, practical experience, and a deep understanding of both the design and implementation processes.","I guide each project through all stages — from concept to completion — ensuring the process is clear, smooth, and comfortable for the client.","I would be pleased to become your partner in creating a harmonious interior where you truly enjoy living."],"founder":"Artem Nikolaev","founderRole":"Founder, INTERIAL","stats":[["15+","years of turning ideas into reality"],["90+","verified manufacturers of furniture and materials"],["50+","successfully completed projects"],["5000+","hours of creativity and professionalism"]],"servicesLabel":"Services","servicesTitle":"From the first *sketch* to the **finished** interior.","servicesIntro":"Professional interior design in Riga with an individual approach.","services":[["Interior Design","We create a thoughtful and stylish interior to suit your lifestyle.","Interior design services help create maximum comfort and quality of life in your interior. The project is developed around your wishes and possibilities, without losing aesthetics and functionality in the final result."],["Turnkey Interior Design","We realise projects from the first sketches to a fully finished interior.","Your time is the most valuable resource, so we take on the whole organisation. With a turnkey project, you entrust us with every stage of creating and realising the interior, from concept to decoration — even if you are abroad."],["Designer’s Supervision","We monitor the execution of all work to ensure the result precisely matches the design project.","Professional oversight of the design project at every stage, from the start of renovation to final handover. We make sure all work complies with the approved concept, specifications and visualizations."],["Custom Furniture","We create custom furniture according to your dimensions, style, and interior design needs.","Custom solutions for your interior. We create furniture that fits perfectly into any space, enhances its style and makes life more comfortable — from concept to installation."],["Interior Project Content","The design project includes everything you need to create your unique interior: from the initial concept and detailed plans to visualizations that let you see the future space before work begins.","Planning options, stylistic and colour solutions, selection of furniture, lighting and finishing materials, 3D visualizations, and a full set of technical drawings and specifications for builders."]],"crLabel":"From concept to realization","crTitle":"From *concept* to **realization**","crSub":"We control all processes to ensure the interior is realized with maximum precision.","crCaption":"Kitchen-living room, 17 m² — completed in 2025","concept":"Concept","realization":"Realization","drag":"Drag to compare","projectsLabel":"Selected projects","projectsTitle":"Interiors with *character*","projectsIntro":"In our portfolio, you’ll find examples of completed and designed interiors. Each project features a personalized approach and attention to detail.","viewProject":"View project","processLabel":"Process","processTitle":"How a project *comes together*","process":[["Technical Brief",["Meeting, discussion of your wishes and the stylistic direction of the interior","Drawing up a detailed technical brief based on your wishes and agreeing on the project cost"]],["Interior Concept",["Taking room measurements","Developing layout options","Interior stylistic solutions","Selecting finishing materials, equipment, furniture and decor","3D visualization — realistic images of the rooms, so you can see how your future interior will look"]],["Technical Interior Project",["Working drawings, plans and material specifications for the builders carrying out the renovation","Working drawings for built-in furniture and interior items"]],["Designer’s Supervision",["Site visits during construction","Designer’s supervision of the design project’s realization","Coordination of contractors’ work"]]],"whyLabel":"Why INTERIAL","whyTitle":"Unique advantages of *our studio*","why":[["Up to","20%","savings on your budget","We eliminate unnecessary expenses even before the renovation begins."],["Up to","80%","of your time saved","We organize the process, selection of materials, and delivery without involving the client in operational tasks."],["","","Realization without deviations from the project","We work on every detail so that the interior is realized as accurately as possible."],["","","Full control of contractors","We take charge of interaction with builders and control the quality of work at all stages."],["","","Transparent budget before the project starts","We create realistic estimates and help you manage your budget without unexpected expenses."],["","","Favorable conditions on materials and furniture","We work directly with suppliers, which allows us to optimize the project budget."]],"guaranteeTitle":"Quality guarantee","guaranteeIntro":"We are confident in the quality of our work and provide guarantees for all stages of the project.","guarantees":[["Accuracy of execution","All drawings and plans are executed with maximum precision to avoid mistakes and shortcomings during realization."],["Compliance with the project","The final result will exactly match the approved design, taking into account all wishes and requirements."],["Materials and execution","We work only with proven contractors and high-quality materials, ensuring the durability and reliability of all solutions."],["Support","During the first year after completion, we provide consultations on operation and possible improvements."]],"costTitle":"Design project *cost*","costIntro":"The cost of an interior design project is calculated individually for each object and depends on:","costFactors":["Type of the object (living space / office / restaurant)","Area of the rooms","Location of the object","Finishes and stage of the object","Stylistic direction of the interior","The client’s specific technical brief"],"costNote":"The cost of designer’s supervision is calculated individually.","costCta":"Get the price offer","reviewsLabel":"Reviews","quote":"We turned to Interial because we wanted not only a beautiful interior, but also a perfectly organized renovation. The result exceeded our expectations! The design turned out stylish, cozy and completely consistent with our lifestyle. The drawings and technical part were worked out at the highest level — the builders noted that everything was clear and thought out to the smallest detail. Thanks to this, our renovation went without delays and unnecessary costs. Thank you very much for your professionalism and attention to detail!","quoteLead":"The result *exceeded* our **expectations!**","quoteName":"Olga and Dmitry S.","ctaTitle":"Let’s create a space that *feels like* **yours**.","ctaSub":"Tell us about your project. We would be happy to discuss your ideas and help bring them to life.","ctaBtn":"Start your project","contactLabel":"Contacts","contactTitle":"Contact *us*","contactName":"Artem Nikolayev","city":"Riga, Latvia","respond":"We will respond within 24 hours","fName":"Name","fPhone":"Telephone","fEmail":"Email","fMsg":"Project description","send":"Send request","sent":"Thank you. Your email app will open with the message ready to send to siainterial@gmail.com.","invalid":"Please fill in your name and at least a phone number or an email.","copy":"Copy message","copied":"Copied","back":"All projects","next":"Next project","prev":"Previous project","similar":"Discuss a similar project","gallery":"Gallery","details":"Details and materials","location":"Location","area":"Area","styleL":"Style","apartment":"Apartment","house":"Private house","contemporary":"Contemporary","classic":"Classic","rights":"All rights reserved.","follow":"Follow the studio","metaTitle":"INTERIAL — Interior Design Studio in Riga","guaranteeH":"Quality *guarantee*","statement":"An interior is a reflection of a person’s *personality, habits,* and **lifestyle**.","costLead":"The cost depends on","dragHint":"Scroll to explore","aboutProject":"About the project","view":"View","drag2":"Drag","allProjectsCta":"Your interior could be *next*.","numbersLabel":"The studio in numbers","fb":{"myName":"My name is","lead":"That is why I create not only visually appealing spaces, but *truly thoughtful* and **functional** interiors where comfort is combined with aesthetics and attention to detail.","facts":[["Projects","Apartments, private houses and commercial facilities"],["Geography","Riga and abroad"],["Approach","From concept to completion"]],"body":["In my work, I carefully consider **the architecture of the space**, **the client’s lifestyle**, and **the specific objectives** of each project. I rely on professional education, practical experience, and a deep understanding of both the design and implementation processes.","I guide each project through all stages, ensuring the process is clear, smooth, and comfortable for the client."],"closing":"I would be pleased to become your partner in creating a harmonious interior where you *truly enjoy living*."}},"lv":{"nav":["Studija","Pakalpojumi","Projekti","Process","Atsauksmes","Kontakti"],"navCta":"Sāciet savu projektu","menu":"Izvēlne","close":"Aizvērt","heroEyebrow":"Interjera dizaina studija Rīgā","heroTitle":"Interjeri, kas veidoti, ņemot vērā *Jūsu* **dzīvesveidu**.","heroSub":"INTERIAL ir interjera dizaina studija Rīgā, kas veido pārdomātas, laikam pāri stāvošas telpas — no pirmās koncepcijas līdz gatavam interjeram.","heroCta1":"Apskatīt projektus","heroCta2":"Apspriest savu projektu","scroll":"Ritināt","heroCaption":"Privātmāja Berģos · 230 m²","studioLabel":"Studija","studioTitle":"Dizains nav tikai telpas *izskats*. Tā ir **sajūta**, ko tā rada.","about":["Mani sauc Artjoms Nikolajevs, un esmu pārliecināts, ka interjers ir cilvēka personības, ieradumu un dzīvesveida atspoguļojums. Tāpēc veidoju ne tikai vizuāli pievilcīgas, bet patiesi pārdomātas un funkcionālas telpas, kur komforts apvienojas ar estētiku un rūpīgi izstrādātām detaļām.","Profesionāli nodarbojos ar dzīvokļu, privātmāju un komercīpašumu interjera dizainu Rīgā un ārzemēs. Darbā ņemu vērā telpas arhitektūru, klienta dzīvesveidu un konkrētā projekta uzdevumus. Balstos uz profesionālo izglītību, praktisko pieredzi un padziļinātu izpratni par projektēšanas un realizācijas procesiem.","Pavadu projektu visos posmos — no idejas līdz realizācijai, nodrošinot klientam mierīgu, saprotamu un pārdomātu procesu.","Ar prieku kļūšu par Jūsu partneri harmoniska interjera radīšanā, kurā patiesi ir patīkami dzīvot."],"founder":"Artjoms Nikolajevs","founderRole":"INTERIAL dibinātājs","stats":[["15+","gadus pārvēršam idejas realitātē"],["90+","pārbaudīti mēbeļu un materiālu ražotāji"],["50+","veiksmīgi pabeigti projekti"],["5000+","stundas radošuma un profesionalitātes"]],"servicesLabel":"Pakalpojumi","servicesTitle":"No pirmās *skices* līdz **gatavam** interjeram.","servicesIntro":"Piedāvājam profesionālu interjera dizainu Rīgā ar personisku pieeju.","services":[["Interjera dizains","Mēs radām pārdomātus un stilīgus interjerus, kas atbilst Jūsu dzīvesveidam.","Interjera dizaina pakalpojumi palīdz radīt maksimālu komfortu un dzīves kvalitāti Jūsu interjerā. Projekts tiek izstrādāts, ņemot vērā Jūsu vēlmes un iespējas, nezaudējot galarezultāta estētiku un funkcionalitāti."],["Interjera dizains „līdz atslēgai”","Mēs īstenojam projektus no pirmajām skicēm līdz pilnībā pabeigtam interjeram.","Jūsu laiks ir visvērtīgākais resurss, tāpēc mēs uzņemamies visu organizēšanu. Izvēloties projektu „līdz atslēgai”, Jūs mums uzticat katru interjera izveides un realizācijas posmu — no koncepcijas līdz apdarei — pat ja atrodaties ārzemēs."],["Autoruzraudzība","Mēs uzraugām visu darbu izpildi, lai rezultāts precīzi atbilstu dizaina projektam.","Profesionāla dizaina projekta uzraudzība katrā posmā — no remonta sākuma līdz objekta nodošanai. Mēs nodrošinām, ka visi darbi atbilst apstiprinātajai koncepcijai, specifikācijām un vizualizācijām."],["Mēbeles pēc pasūtījuma","Mēs izgatavojam mēbeles pēc individuāla pasūtījuma atbilstoši Jūsu interjera dizaina prasībām.","Individuāli risinājumi Jūsu interjeram. Mēs radām mēbeles, kas ideāli iederas jebkurā telpā, uzsver tās stilu un padara dzīvi ērtāku — no idejas izstrādes līdz uzstādīšanai."],["Interjera projekta saturs","Dizaina projekts ietver visu nepieciešamo, lai izveidotu Jūsu unikālo interjeru: no sākotnējās koncepcijas un detalizētiem plāniem līdz vizualizācijām, kas ļauj ieraudzīt nākotnes telpu jau pirms darbu uzsākšanas.","Plānošanas varianti, stilistiskie un krāsu risinājumi, mēbeļu, apgaismojuma un apdares materiālu izvēle, 3D vizualizācijas, kā arī pilns tehnisko rasējumu un specifikāciju komplekts būvniekiem."]],"crLabel":"No koncepcijas līdz realizācijai","crTitle":"No *koncepcijas* līdz **realizācijai**","crSub":"Mēs kontrolējam visus procesus, lai interjers tiktu realizēts ar maksimālu precizitāti.","crCaption":"Virtuve-viesistaba, 17 m² — pabeigta 2025. gadā","concept":"Koncepcija","realization":"Realizācija","drag":"Velciet, lai salīdzinātu","projectsLabel":"Izvēlētie projekti","projectsTitle":"Interjeri ar *raksturu*","projectsIntro":"Mūsu portfolio atradīsiet pabeigtu un projektētu interjeru piemērus. Katram projektam ir personalizēta pieeja un uzmanība detaļām.","viewProject":"Apskatīt projektu","processLabel":"Process","processTitle":"Kā *top* projekts","process":[["Tehniskais uzdevums",["Tikšanās, Jūsu vēlmju un interjera stilistiskā virziena apspriešana","Detalizēta tehniskā uzdevuma sastādīšana, pamatojoties uz Jūsu vēlmēm, un projekta cenas saskaņošana"]],["Interjera skiču projekts",["Telpu mērījumi","Funkcionālā plānojuma variantu izstrāde","Interjera stilistiskais risinājums","Apdares materiālu, aprīkojuma, mēbeļu un dekora piemeklēšana","3D vizualizācija — reālistiski telpu attēli, lai redzētu, kā izskatīsies Jūsu topošais interjers"]],["Tehniskais interjera projekts",["Rasējumu, plānu izstrāde un materiālu specifikāciju sagatavošana remonta veikšanai","Rasējumu izstrāde iebūvētām mēbelēm un interjera priekšmetiem"]],["Autoruzraudzība",["Objekta apmeklējums būvdarbu laikā","Autoruzraudzība dizaina projekta īstenošanai","Izpildītāju darbu koordinācija"]]],"whyLabel":"Kāpēc INTERIAL","whyTitle":"Mūsu studijas *unikālās* priekšrocības","why":[["Līdz pat","20%","budžeta ietaupījums","Mēs novēršam nevajadzīgas izmaksas vēl pirms renovācijas sākuma."],["Līdz pat","80%","Jūsu laika ietaupījums","Mēs organizējam procesu, materiālu izvēli un piegādi, neiesaistot klientu operatīvajos uzdevumos."],["","","Realizācija bez novirzēm no projekta","Mēs izstrādājam katru detaļu, lai interjers tiktu realizēts pēc iespējas precīzāk."],["","","Pilnīga darbuzņēmēju kontrole","Mēs rūpējamies par mijiedarbību ar celtniekiem un kontrolējam darba kvalitāti visos posmos."],["","","Caurspīdīgs budžets pirms projekta uzsākšanas","Mēs veidojam reālistiskas tāmes un palīdzam Jums pārvaldīt budžetu bez neparedzētiem izdevumiem."],["","","Labvēlīgi noteikumi materiāliem un mēbelēm","Mēs sadarbojamies tieši ar piegādātājiem, kas ļauj optimizēt projekta budžetu."]],"guaranteeTitle":"Kvalitātes garantija","guaranteeIntro":"Mēs esam pārliecināti par sava darba kvalitāti un sniedzam garantijas visiem projekta posmiem.","guarantees":[["Izpildes precizitāte","Visi rasējumi un plāni tiek veidoti ar maksimālu precizitāti, lai izvairītos no kļūdām un nepilnībām realizācijas procesā."],["Atbilstība projektam","Gala rezultāts precīzi atbildīs apstiprinātajam projektam, ņemot vērā visas vēlmes un prasības."],["Materiāli un izpilde","Strādājam tikai ar pārbaudītiem darbuzņēmējiem un kvalitatīviem materiāliem, nodrošinot visu risinājumu izturību un uzticamību."],["Atbalsts","Pirmajā gadā pēc projekta pabeigšanas sniedzam konsultācijas par ekspluatāciju un iespējamiem uzlabojumiem."]],"costTitle":"Dizaina projekta *izmaksas*","costIntro":"Interjera dizaina projekta izmaksas tiek aprēķinātas katram objektam individuāli un ir atkarīgas no:","costFactors":["Objekta tipa (dzīvojamā platība / birojs / restorāns)","Telpu platības","Objekta atrašanās vietas","Objekta apdares un posma","Interjera stilistiskā virziena","Konkrētā pasūtītāja tehniskā uzdevuma"],"costNote":"Autoruzraudzības izmaksas tiek aprēķinātas individuāli.","costCta":"Aprēķināt projekta cenu","reviewsLabel":"Atsauksmes","quote":"Mēs vērsāmies pie Interial, jo vēlējāmies ne tikai skaistu interjeru, bet arī perfekti organizētu renovāciju. Rezultāts pārsniedza mūsu cerības! Dizains bija stilīgs, mājīgs un lieliski atbilstošs mūsu dzīvesveidam. Rasējumi un tehniskās detaļas bija augstākajā līmenī — celtnieki atzīmēja, ka viss bija skaidrs un pārdomāts līdz pēdējai detaļai. Pateicoties tam, mūsu renovācija noritēja gludi un bez liekiem izdevumiem. Liels paldies par Jūsu profesionalitāti un uzmanību detaļām!","quoteLead":"Rezultāts *pārsniedza* mūsu **cerības!**","quoteName":"Olga un Dmitrijs S.","ctaTitle":"Radīsim telpu, kurā Jūs *jutīsieties* kā **mājās**.","ctaSub":"Pastāstiet mums par savu projektu. Mēs ar prieku apspriedīsim Jūsu idejas un palīdzēsim tās īstenot.","ctaBtn":"Sāciet savu projektu","contactLabel":"Kontakti","contactTitle":"Sazinieties *ar mums*","contactName":"Artjoms Nikolajevs","city":"Rīga, Latvija","respond":"Atbildēsim 24 stundu laikā","fName":"Vārds","fPhone":"Telefons","fEmail":"E-pasts","fMsg":"Projekta apraksts","send":"Nosūtīt pieprasījumu","sent":"Paldies. Tiks atvērta Jūsu e-pasta lietotne ar ziņojumu, kas sagatavots nosūtīšanai uz siainterial@gmail.com.","invalid":"Lūdzu, norādiet savu vārdu un vismaz tālruņa numuru vai e-pasta adresi.","copy":"Kopēt ziņojumu","copied":"Nokopēts","back":"Visi projekti","next":"Nākamais projekts","prev":"Iepriekšējais projekts","similar":"Apspriest līdzīgu projektu","gallery":"Galerija","details":"Detaļas un materiāli","location":"Atrašanās vieta","area":"Platība","styleL":"Stils","apartment":"Dzīvoklis","house":"Privātmāja","contemporary":"Mūsdienīgs","classic":"Klasisks","rights":"Visas tiesības aizsargātas.","follow":"Sekojiet studijai","metaTitle":"INTERIAL — interjera dizaina studija Rīgā","guaranteeH":"Kvalitātes *garantija*","statement":"Interjers ir cilvēka *personības, ieradumu* un **dzīvesveida** atspoguļojums.","costLead":"Izmaksas ir atkarīgas no","dragHint":"Ritiniet, lai apskatītu","aboutProject":"Par projektu","view":"Skatīt","drag2":"Vilkt","allProjectsCta":"Jūsu interjers varētu būt *nākamais*.","numbersLabel":"Studija skaitļos","fb":{"myName":"Mani sauc","lead":"Tāpēc veidoju ne tikai vizuāli pievilcīgas, bet *patiesi pārdomātas* un **funkcionālas** telpas, kur komforts apvienojas ar estētiku un rūpīgi izstrādātām detaļām.","facts":[["Projekti","Dzīvokļi, privātmājas un komercīpašumi"],["Ģeogrāfija","Rīgā un ārzemēs"],["Pieeja","No idejas līdz realizācijai"]],"body":["Darbā ņemu vērā **telpas arhitektūru**, **klienta dzīvesveidu** un **konkrētā projekta uzdevumus**. Balstos uz profesionālo izglītību, praktisko pieredzi un padziļinātu izpratni par projektēšanas un realizācijas procesiem.","Pavadu projektu visos posmos, nodrošinot klientam mierīgu, saprotamu un pārdomātu procesu."],"closing":"Ar prieku kļūšu par Jūsu partneri harmoniska interjera radīšanā, kurā *patiesi ir patīkami dzīvot*."}},"ru":{"nav":["Студия","Услуги","Проекты","Процесс","Отзывы","Контакты"],"navCta":"Начать проект","menu":"Меню","close":"Закрыть","heroEyebrow":"Студия дизайна интерьера в Риге","heroTitle":"Интерьеры, *созданные* вокруг вашего **образа жизни**.","heroSub":"INTERIAL — студия дизайна интерьера в Риге. Мы создаём продуманные, вневременные пространства — от первой концепции до готового интерьера.","heroCta1":"Смотреть проекты","heroCta2":"Обсудить проект","scroll":"Листайте","heroCaption":"Частный дом в Bergi · 230 м²","studioLabel":"Студия","studioTitle":"Дизайн — это не только то, как пространство *выглядит*. Это то, как оно **ощущается**.","about":["Меня зовут Артём Николаев, и я убеждён, что интерьер — это отражение личности, привычек и образа жизни человека. Поэтому создаю не просто красивые, а по-настоящему продуманные и функциональные пространства, где комфорт сочетается с эстетикой и вниманием к деталям.","Занимаюсь профессиональным дизайном квартир, частных домов, а также коммерческих объектов в Риге и за рубежом. В работе учитываю архитектуру объекта, образ жизни клиента и практические задачи пространства. Опираюсь на профильное образование, практический опыт и глубокое понимание процессов проектирования и реализации.","Сопровождаю проект на всех этапах — от идеи до воплощения, делая этот путь для клиента спокойным, понятным и комфортным.","Буду рад стать вашим партнёром в создании гармоничного интерьера, в котором действительно приятно жить."],"founder":"Артём Николаев","founderRole":"Основатель INTERIAL","stats":[["15+","лет превращаем идеи в реальность"],["90+","проверенных производителей мебели и материалов"],["50+","успешно завершённых проектов"],["5000+","часов творчества и профессионализма"]],"servicesLabel":"Услуги","servicesTitle":"От первого *эскиза* до **готового** интерьера.","servicesIntro":"Мы предлагаем профессиональный дизайн интерьера в Риге с индивидуальным подходом.","services":[["Дизайн интерьера","Создаём продуманный и стильный интерьер под ваш образ жизни.","Услуги дизайна интерьера помогают создать максимальный комфорт и качество жизни в вашем доме. Проект разрабатывается с учётом ваших пожеланий и возможностей — без потери эстетики и функциональности в конечном результате."],["Дизайн интерьера «под ключ»","Реализуем проект от первых эскизов до полностью готового интерьера.","Ваше время — самый ценный ресурс, поэтому мы берём на себя всю организацию. В проекте «под ключ» вы доверяете нам каждый этап создания и воплощения интерьера — от концепции до отделки, даже если вы находитесь за границей."],["Авторский надзор","Контролируем выполнение всех работ, чтобы результат точно соответствовал дизайн-проекту.","Профессиональный контроль реализации проекта на каждом этапе — от начала ремонта до финальной сдачи объекта. Мы следим за тем, чтобы все работы соответствовали утверждённой концепции, спецификациям и визуализациям."],["Мебель на заказ","Создаём индивидуальную мебель по вашим размерам, стилю и задачам интерьера.","Индивидуальные решения для вашего интерьера. Мы создаём мебель, которая идеально вписывается в любое пространство, подчёркивает его стиль и делает жизнь комфортнее — от разработки концепции до монтажа."],["Состав дизайн-проекта","Дизайн-проект включает всё необходимое для создания вашего уникального интерьера: от первоначальной концепции и подробных планов до визуализаций, которые позволяют увидеть будущее пространство ещё до начала работ.","Варианты планировки, стилистические и цветовые решения, подбор мебели, освещения и отделочных материалов, 3D-визуализации, а также полный комплект технических чертежей и спецификаций для строителей."]],"crLabel":"От концепции к реализации","crTitle":"От *концепции* к **реализации**","crSub":"Контролируем все процессы, чтобы интерьер был реализован максимально точно.","crCaption":"Кухня-гостиная, 17 м² — реализовано в 2025 году","concept":"Концепция","realization":"Реализация","drag":"Потяните, чтобы сравнить","projectsLabel":"Избранные проекты","projectsTitle":"Интерьеры с *характером*","projectsIntro":"В нашем портфолио вы найдёте примеры реализованных и разработанных интерьеров. Каждый проект — это индивидуальный подход и внимание к деталям.","viewProject":"Смотреть проект","processLabel":"Процесс","processTitle":"Как *создаётся* проект","process":[["Техническое задание",["Встреча, обсуждение ваших пожеланий и стилистического направления интерьера","Составление подробного технического задания на основе ваших пожеланий и согласование цены за проект"]],["Эскизный проект интерьера",["Обмеры помещения","Разработка вариантов планировочного решения","Стилистическое решение интерьера","Подбор отделочных материалов, оборудования, мебели и декора","3D-визуализация — реалистичные изображения помещений, чтобы увидеть, как будет выглядеть ваш будущий интерьер"]],["Технический проект интерьера",["Разработка рабочих чертежей, планов и спецификаций материалов для реализации ремонта строителями","Разработка рабочих чертежей для встроенной мебели и предметов интерьера"]],["Авторский надзор",["Посещение объекта в процессе стройки","Авторский надзор за реализацией дизайн-проекта","Координация работ подрядчиков"]]],"whyLabel":"Почему INTERIAL","whyTitle":"Уникальные *преимущества* нашей студии","why":[["До","20%","экономии бюджета","За счёт точного планирования и подбора решений исключаем лишние расходы ещё до начала ремонта."],["До","80%","экономии вашего времени","Организуем процесс, подбор материалов и поставки без вовлечения клиента в операционные задачи."],["","","Реализация без расхождений с проектом","Прорабатываем каждую деталь так, чтобы интерьер был реализован максимально точно."],["","","Полный контроль подрядчиков","Берём на себя взаимодействие со строителями и контролируем качество работ на всех этапах."],["","","Прозрачный бюджет до старта","Формируем реалистичную смету и помогаем распределить бюджет без неожиданных затрат."],["","","Выгодные условия на материалы и мебель","Работаем с поставщиками напрямую, что позволяет оптимизировать бюджет проекта."]],"guaranteeTitle":"Гарантия качества","guaranteeIntro":"Мы уверены в качестве своей работы и предоставляем гарантии на все этапы проекта.","guarantees":[["Точность исполнения","Все чертежи и планы выполняются с максимальной точностью, чтобы избежать ошибок и недочётов в процессе реализации."],["Соответствие проекту","Конечный результат будет точно соответствовать утверждённому дизайну, с учётом всех пожеланий и требований."],["Материалы и исполнение","Работаем только с проверенными подрядчиками и качественными материалами, обеспечивая долговечность и надёжность всех решений."],["Поддержка","В течение первого года после завершения проекта предоставляем консультации по эксплуатации и возможным улучшениям."]],"costTitle":"Стоимость *дизайн-проекта*","costIntro":"Стоимость проекта интерьера рассчитывается индивидуально для каждого объекта и зависит от:","costFactors":["Назначения объекта (жилое пространство / офис / ресторан)","Площади помещений","Расположения объекта","Отделки и стадии объекта","Стилистического направления интерьера","Конкретного технического задания заказчика"],"costNote":"Стоимость авторского надзора рассчитывается индивидуально.","costCta":"Рассчитать стоимость проекта","reviewsLabel":"Отзывы","quote":"Мы обратились к Interial, потому что хотели не только красивый интерьер, но и идеально организованный ремонт. Результат превзошёл наши ожидания! Дизайн получился стильным, уютным и полностью соответствующим нашему образу жизни. Чертежи и техническая часть были проработаны на высшем уровне — строители отметили, что всё понятно и продумано до мелочей. Благодаря этому наш ремонт прошёл без задержек и лишних затрат. Огромное спасибо за профессионализм и внимание к деталям!","quoteLead":"Результат *превзошёл* наши **ожидания!**","quoteName":"Ольга и Дмитрий С.","ctaTitle":"Создадим пространство, которое будет *ощущаться* **вашим**.","ctaSub":"Расскажите нам о своём проекте. Мы с удовольствием обсудим ваши идеи и поможем воплотить их в жизнь.","ctaBtn":"Начать проект","contactLabel":"Контакты","contactTitle":"Связаться *с нами*","contactName":"Артём Николаев","city":"Рига, Латвия","respond":"Ответим в течение 24 часов","fName":"Имя","fPhone":"Телефон","fEmail":"Эл. почта","fMsg":"Описание проекта","send":"Отправить запрос","sent":"Спасибо. Откроется ваше почтовое приложение с готовым письмом на siainterial@gmail.com.","invalid":"Пожалуйста, укажите имя и хотя бы телефон или адрес эл. почты.","copy":"Скопировать сообщение","copied":"Скопировано","back":"Все проекты","next":"Следующий проект","prev":"Предыдущий проект","similar":"Обсудить похожий проект","gallery":"Галерея","details":"Детали и материалы","location":"Местоположение","area":"Площадь","styleL":"Стиль","apartment":"Квартира","house":"Частный дом","contemporary":"Современный","classic":"Классика","rights":"Все права защищены.","follow":"Студия в соцсетях","metaTitle":"INTERIAL — студия дизайна интерьера в Риге","guaranteeH":"Гарантия *качества*","statement":"Интерьер — это отражение *личности, привычек* и **образа жизни** человека.","costLead":"Стоимость зависит от","dragHint":"Листайте, чтобы смотреть","aboutProject":"О проекте","view":"Смотреть","drag2":"Тянуть","allProjectsCta":"Ваш интерьер может стать *следующим*.","numbersLabel":"Студия в цифрах","fb":{"myName":"Меня зовут","lead":"Поэтому создаю не просто красивые, а *по-настоящему продуманные* и **функциональные** пространства, где комфорт сочетается с эстетикой и вниманием к деталям.","facts":[["Объекты","Квартиры, частные дома и коммерческие объекты"],["География","Рига и зарубежье"],["Подход","От идеи до воплощения"]],"body":["В работе учитываю **архитектуру объекта**, **образ жизни клиента** и **практические задачи** пространства. Опираюсь на профильное образование, практический опыт и глубокое понимание процессов проектирования и реализации.","Сопровождаю проект на всех этапах, делая этот путь для клиента спокойным, понятным и комфортным."],"closing":"Буду рад стать вашим партнёром в создании гармоничного интерьера, в котором *действительно приятно жить*."}}},"projects":[{"id":"bergi","type":"house","style":"contemporary","area":230,"cover":"bergi_00","name":{"en":"Bergi","lv":"Berģi","ru":"Bergi"},"title":{"en":"Private house in Bergi","lv":"Privātmāja Berģos","ru":"Частный дом в Bergi"},"loc":{"en":"Bergi","lv":"Berģi","ru":"Bergi"},"desc":{"en":["The interior design for this two-story, 230 sq. m. house in the Bergi village was created as a harmonious blend of modern style and home comfort. The primary goal was to highlight the house’s architecture and fill the space with functional yet aesthetically pleasing solutions.","The concept is based on natural materials, warm tones, and accent elements that create an atmosphere of comfort and respectability. The interior is minimalist yet expressive: every detail is meticulously considered to highlight the owners’ individuality.","This project exemplifies how contemporary design can be not only visually striking but also convenient for everyday life in the countryside."],"lv":["Šīs divstāvu, 230 kvadrātmetru lielās mājas interjera dizains Berģu ciematā tika veidots kā harmonisks mūsdienīga stila un mājas komforta apvienojums. Galvenais mērķis bija izcelt mājas arhitektūru un piepildīt telpu ar funkcionāliem, bet estētiski pievilcīgiem risinājumiem.","Koncepcijas pamatā ir dabiski materiāli, silti toņi un akcenta elementi, kas rada komforta un cienījamības atmosfēru. Interjers ir minimālistisks, bet izteiksmīgs: katra detaļa ir rūpīgi pārdomāta, lai izceltu mājas īpašnieku individualitāti.","Šis projekts ir kļuvis par piemēru tam, kā mūsdienīgs dizains var būt ne tikai vizuāli iespaidīgs, bet arī ērts ikdienas dzīvei ārpus pilsētas."],"ru":["Проект интерьера двухэтажного дома площадью 230 м² в посёлке Bergi был создан как гармоничное сочетание современного стиля и домашнего уюта. Основная цель заключалась в том, чтобы подчеркнуть архитектуру дома и наполнить пространство функциональными, но при этом эстетичными решениями.","В основе концепции — натуральные материалы, тёплые оттенки и акцентные элементы, которые формируют атмосферу комфорта и респектабельности. Интерьер получился лаконичным, но не лишённым выразительности: каждая деталь продумана до мелочей, чтобы подчеркнуть индивидуальность хозяев дома.","Этот проект стал примером того, как современный дизайн может быть не только визуально эффектным, но и удобным для повседневной жизни за городом."]},"details":{"en":["Natural materials","Warm tones","Accent elements","Two-storey house"],"lv":["Dabiski materiāli","Silti toņi","Akcenta elementi","Divstāvu māja"],"ru":["Натуральные материалы","Тёплые оттенки","Акцентные элементы","Двухэтажный дом"]}},{"id":"alberta","type":"apartment","style":"classic","area":200,"cover":"alberta_00","name":{"en":"Alberta iela","lv":"Alberta iela","ru":"Alberta iela"},"title":{"en":"Apartment on Alberta iela","lv":"Dzīvoklis Alberta ielā","ru":"Квартира на Alberta iela"},"loc":{"en":"Alberta Street, Riga","lv":"Alberta iela, Rīga","ru":"Alberta iela, Рига"},"desc":{"en":["A 200 sq m apartment in a classical style was designed in a historic Art Nouveau building on Alberta Street in Riga. Spacious six rooms, high ceilings, and original architecture set the tone for the entire project. The stucco ceilings and fireplaces were carefully restored and decorated with hand-painted gold, emphasizing the historic character of the space.","The designer kitchen became a focal point, with the facades decorated with glass featuring a custom pattern created specifically for this interior. The doors, windows, and parquet floors were carefully restored, preserving their original shapes and textures. Wallpaper from leading designers was used for the walls, and the bathroom was finished with natural marble, lending a discreet luxury to the space.","The project was a harmonious blend of classic style, respect for historical architecture, and thoughtful contemporary design."],"lv":["Vēsturiskā jūgendstila ēkā Alberta ielā, Rīgā, tika projektēts 200 kvadrātmetru liels dzīvoklis klasiskā stilā. Plašas sešas istabas, augsti griesti un oriģināla arhitektūra noteica visa projekta noskaņu. Apmetuma griesti un kamīni tika rūpīgi restaurēti un dekorēti ar rokām apgleznotu zeltu, uzsverot telpas vēsturisko raksturu.","Dizaineru virtuve kļuva par centrālo elementu, fasādēm rotājot stiklu ar īpaši šim interjeram radītu rakstu. Durvis, logi un parketa grīdas tika rūpīgi restaurētas, saglabājot to sākotnējās formas un tekstūras. Sienām tika izmantotas vadošo dizaineru tapetes, bet vannas istaba tika apdarināta ar dabīgu marmoru, piešķirot telpai diskrētu greznību.","Projekts bija harmonisks klasiskā stila, cieņas pret vēsturisko arhitektūru un pārdomāta mūsdienīga dizaina apvienojums."],"ru":["В историческом доме в стиле югендстиль на улице Alberta iela в Риге был реализован дизайн-проект квартиры площадью 200 м² в классическом стиле. Просторные шесть комнат, высокие потолки и оригинальная архитектура задали направление всему проекту. Лепнина на потолках и камины были бережно восстановлены и украшены ручной росписью с использованием золота, что подчеркнуло исторический характер пространства.","Авторская кухня стала одной из центральных зон — фасады были оформлены стёклами с индивидуальным рисунком, созданным специально под этот интерьер. Двери, окна и паркет были тщательно отреставрированы, сохранив оригинальные формы и текстуры. Для отделки стен использовались обои от ведущих дизайнеров, а ванная была оформлена натуральным мрамором, придающим пространству сдержанную роскошь.","Проект стал гармоничным сочетанием классики, уважения к исторической архитектуре и продуманного современного дизайна."]},"details":{"en":["Restored stucco and fireplaces","Hand-painted gold","Glass fronts with a custom pattern","Natural marble bathroom"],"lv":["Restaurēts apmetums un kamīni","Ar rokām apgleznots zelts","Stikla fasādes ar individuālu rakstu","Vannas istaba no dabīgā marmora"],"ru":["Восстановленная лепнина и камины","Ручная роспись золотом","Стеклянные фасады с индивидуальным рисунком","Ванная из натурального мрамора"]}},{"id":"ramava","type":"house","style":"classic","area":180,"cover":"ramava_00","name":{"en":"Rāmava","lv":"Rāmava","ru":"Rāmava"},"title":{"en":"Private house in Rāmava","lv":"Privātmāja Rāmavā","ru":"Частный дом в Rāmava"},"loc":{"en":"Rāmava","lv":"Rāmava","ru":"Rāmava"},"desc":{"en":["This completed design project for a private home in Rāmava is the embodiment of classic style with a contemporary twist. The interiors feature a light palette dominated by milky, creamy, and crisp white hues, accented with elegant gold accents. Architectural decor, moldings, mirrored inserts, and fine materials create an atmosphere of aristocratic sophistication while maintaining a light and modern feel.","Every room in the house has been carefully thought out down to the last detail: from the exquisite kitchen with its marble countertop and warm metal fittings to the cozy living room with its upholstered furniture and symmetrical layout. The spaces are filled with natural light and harmonious forms, lending the home a distinctive character — at once formal and homely.","Particular attention has been paid to the bedroom, where the tranquility and rhythm of classic lines reign supreme. Textile elements, decorative panels, and soft lighting create an atmosphere conducive to complete relaxation. The project demonstrates how to preserve the spirit of classicism while creating an interior that is functional, bright, and relevant to modern living."],"lv":["Šis pabeigtais privātmājas dizaina projekts Rāmavā ir klasiskā stila iemiesojums ar mūsdienīgu pieskaņu. Interjerā dominē pienaini, krēmīgi un kraukšķīgi balti toņi, ko papildina eleganti zelta akcenti. Arhitektūras dekors, līstes, spoguļu ielaidumi un izsmalcināti materiāli rada aristokrātiskas izsmalcinātības atmosfēru, vienlaikus saglabājot vieglu un modernu sajūtu.","Katra mājas istaba ir rūpīgi izstrādāta līdz pēdējai detaļai: sākot ar izsmalcinātu virtuvi ar marmora darba virsmu un siltu metāla furnitūru un beidzot ar mājīgu viesistabu ar mīkstajām mēbelēm un simetrisku plānojumu. Telpas ir piepildītas ar dabisko gaismu un harmoniskām formām, piešķirot mājai unikālu raksturu — vienlaikus formālu un mājīgu.","Īpaša uzmanība tika pievērsta guļamistabai, kur valda klasisko līniju miers un ritms. Tekstila elementi, dekoratīvie paneļi un maigs apgaismojums rada vidi pilnvērtīgai atpūtai. Projekts demonstrē, kā saglabāt klasicisma garu, vienlaikus radot interjeru, kas ir funkcionāls, gaišs un atbilstošs mūsdienu dzīvesveidam."],"ru":["Этот реализованный дизайн-проект частного дома в Rāmava — воплощение классического стиля в современном исполнении. Интерьеры выполнены в светлой палитре с преобладанием молочных, кремовых и белоснежных оттенков, подчёркнутых изящными золотыми акцентами. Архитектурный декор, лепнина, зеркальные вставки и благородные материалы создают атмосферу аристократичной утончённости, сохраняя при этом лёгкость и актуальность.","Каждое помещение в доме продумано до мелочей: от изысканной кухни с мраморной столешницей и фурнитурой в тёплом металле до уютной гостиной с мягкой мебелью и симметричной композицией. Пространства наполнены естественным светом и гармонией форм, что придаёт дому особый характер — он одновременно торжественный и по-домашнему тёплый.","Особое внимание уделено спальне, где главенствует спокойствие и ритм классических линий. Элементы текстиля, декоративные панели и мягкий свет создают обстановку для полноценного отдыха. Проект демонстрирует, как можно сохранить дух классики, сделав интерьер функциональным, светлым и актуальным для современной жизни."]},"details":{"en":["Milky, cream and white palette","Gold accents","Mouldings and mirrored inserts","Marble kitchen worktop"],"lv":["Pienaini, krēmīgi un balti toņi","Zelta akcenti","Līstes un spoguļu ielaidumi","Marmora virtuves darba virsma"],"ru":["Молочные, кремовые и белые оттенки","Золотые акценты","Лепнина и зеркальные вставки","Мраморная столешница на кухне"]}},{"id":"babite","type":"house","style":"contemporary","area":170,"cover":"babite_01","name":{"en":"Babīte","lv":"Babīte","ru":"Babite"},"title":{"en":"Private house in Babīte","lv":"Privātmāja Babītē","ru":"Частный дом в Babite"},"loc":{"en":"Babīte, Jūrmala","lv":"Babīte, Jūrmala","ru":"Babite, Юрмала"},"desc":{"en":["The project was conceived as the embodiment of a contemporary style, where every detail is subordinated to the idea of harmony and comfort. During the implementation, special attention was paid to natural tones and textures — wood, stone, and soft fabric surfaces create a sense of naturalness and comfort.","The kitchen and living room form a single space, where the design focuses on everyday convenience. Minimalistic facades, built-in storage systems, and laconic lines emphasize the architectural purity, while the warm wood tone adds character and individuality to the home. The lighting scenarios are carefully designed to change the mood of the interior depending on the time of day and the situation.","The bedroom has become a tranquil haven, where visual simplicity meets atmospheric depth. Soft textiles, subtle lighting, and a neutral palette create the perfect place for relaxation. This project is more than just a pretty picture; it’s a fully realized space where modern aesthetics meet comfort and life."],"lv":["Projekts tika iecerēts kā mūsdienīga stila iemiesojums, kur katra detaļa ir pakārtota harmonijas un komforta idejai. Īstenošanas laikā īpaša uzmanība tika pievērsta dabiskiem toņiem un tekstūrām — koks, akmens un mīkstas auduma virsmas rada dabiskuma un komforta sajūtu.","Virtuve un dzīvojamā istaba veido vienotu telpu, kur dizains ir vērsts uz ikdienas ērtībām. Minimālistiskas fasādes, iebūvētās uzglabāšanas sistēmas un lakoniskās līnijas uzsver arhitektonisko tīrību, savukārt siltais koka tonis piešķir mājoklim raksturu un individualitāti. Apgaismojuma scenāriji ir rūpīgi izstrādāti, lai mainītu interjera noskaņojumu atkarībā no diennakts laika un situācijas.","Guļamistaba ir kļuvusi par mierīgu oāzi, kur vizuālā vienkāršība satiekas ar atmosfērisku dziļumu. Mīkstie tekstilizstrādājumi, smalks apgaismojums un neitrāla palete rada perfektu vietu atpūtai. Šis projekts ir vairāk nekā tikai skaists attēls; tā ir pilnībā realizēta telpa, kur mūsdienīga estētika satiekas ar komfortu un dzīvību."],"ru":["Проект задумывался как воплощение современного стиля, в котором каждая деталь подчинена идее гармонии и комфорта. В процессе реализации особое внимание уделялось натуральным оттенкам и текстурам — дерево, камень и мягкие тканевые поверхности создают ощущение естественности и уюта.","Кухня и гостиная образуют единое пространство, где дизайн работает на повседневное удобство. Минималистичные фасады, встроенные системы хранения и лаконичные линии подчёркивают архитектурную чистоту, а тёплый оттенок древесины добавляет дому характер и индивидуальность. Световые сценарии тщательно продуманы: они помогают менять настроение интерьера в зависимости от времени суток и ситуации.","Спальня стала тихим убежищем, где визуальная простота сочетается с глубиной атмосферы. Мягкий текстиль, деликатная подсветка и нейтральная палитра создают идеальное место для отдыха. Этот проект — не просто красивая картинка, а полностью реализованное пространство, где современная эстетика встречается с уютом и жизнью."]},"details":{"en":["Wood, stone and soft fabrics","Minimalist fronts","Built-in storage systems","Lighting scenarios for every time of day"],"lv":["Koks, akmens un mīksti audumi","Minimālistiskas fasādes","Iebūvētas uzglabāšanas sistēmas","Apgaismojuma scenāriji jebkuram diennakts laikam"],"ru":["Дерево, камень и мягкие ткани","Минималистичные фасады","Встроенные системы хранения","Световые сценарии для любого времени суток"]}},{"id":"garupe","type":"house","style":"contemporary","area":190,"cover":"garupe_04","name":{"en":"Garupe","lv":"Garupe","ru":"Garupe"},"title":{"en":"Private house in Garupe","lv":"Privātmāja Garupē","ru":"Частный дом в Garupe"},"loc":{"en":"Garupe","lv":"Garupe","ru":"Garupe"},"desc":{"en":["This private home project is designed for comfortable and harmonious living, with every area carefully considered for functionality and aesthetics. The interior combines soft natural tones, high-quality materials, and a calm, balanced palette, creating a cozy and modern atmosphere.","The main idea of the project is to create a space that is equally comfortable for daily living and entertaining. An open floor plan, thoughtful lighting, and minimalist forms help maintain a feeling of lightness and space without overloading the interior with details.","The home combines modern solutions with a warm, homely atmosphere. Thanks to a unified style and carefully selected accents, the interior appears cohesive, harmonious, and durable, reflecting the owners’ individual character and lifestyle."],"lv":["Šis privātmājas projekts ir veidots ērtai un harmoniskai dzīvošanai, rūpīgi pārdomājot katras zonas funkcionalitāti un estētiku. Interjerā apvienoti maigi dabiski toņi, augstas kvalitātes materiāli un mierīga, līdzsvarota palete, radot mājīgu un modernu atmosfēru.","Projekta galvenā ideja ir radīt telpu, kas ir vienlīdz ērta gan ikdienas dzīvei, gan viesu uzņemšanai. Atvērts plānojums, pārdomāts apgaismojums un minimālistiskas formas palīdz saglabāt viegluma un plašuma sajūtu, nepārslogojot interjeru ar detaļām.","Māja apvieno mūsdienīgus risinājumus ar siltu, mājīgu atmosfēru. Pateicoties vienotam stilam un rūpīgi izvēlētiem akcentiem, interjers šķiet saskaņots, harmonisks un izturīgs, atspoguļojot īpašnieku individuālo raksturu un dzīvesveidu."],"ru":["Этот проект частного дома создан для комфортной и гармоничной жизни, где каждая зона продумана с точки зрения функциональности и эстетики. Интерьер основан на сочетании мягких натуральных оттенков, качественных материалов и спокойной, уравновешенной палитры, что формирует атмосферу уюта и современности.","Основная идея проекта — создать пространство, которое будет одинаково удобным для ежедневного проживания и для приёма гостей. Открытая планировка, продуманное освещение и лаконичные формы помогают поддерживать ощущение лёгкости и пространства, не перегружая интерьер деталями.","Дом объединяет в себе современные решения и тёплую домашнюю атмосферу. Благодаря единой стилистике и грамотно подобранным акцентам интерьер выглядит цельным, гармоничным и долговечным, отражая индивидуальный характер и образ жизни владельцев."]},"details":{"en":["Soft natural tones","Open floor plan","Thoughtful lighting","Minimalist forms"],"lv":["Maigi dabiski toņi","Atvērts plānojums","Pārdomāts apgaismojums","Minimālistiskas formas"],"ru":["Мягкие натуральные оттенки","Открытая планировка","Продуманное освещение","Лаконичные формы"]}},{"id":"dzintari","type":"apartment","style":"contemporary","area":105,"cover":"dzintari_00","name":{"en":"Dzintari","lv":"Dzintari","ru":"Дзинтари"},"title":{"en":"Apartment in Park Residence, Dzintari","lv":"Dzīvoklis Park Residence, Dzintaros","ru":"Квартира в Park Residence, Дзинтари"},"loc":{"en":"Dzintari, Jūrmala","lv":"Dzintari, Jūrmala","ru":"Дзинтари, Юрмала"},"desc":{"en":["This apartment in the Park Residence residential complex in Jūrmala features a contemporary design, combining minimalist forms, warm wood tones, and thoughtful lighting. The space is filled with light thanks to panoramic windows and mirrored surfaces, visually expanding the interior and connecting it with the surrounding nature.","The kitchen, dining room, and living room are combined into a single space — open, bright, and functional. Dark cabinetry, built-in appliances, and marble and glossy accents create a sense of elegance and order. Every detail has been carefully considered, from the recessed lighting to the carefully selected furniture.","The bedroom and study area are designed with an emphasis on comfort and tranquility. Soft textures, a calming color scheme, and views of the green garden make these spaces especially cozy. The interior creates an atmosphere in which it’s easy to relax, focus, and simply be at home."],"lv":["Šis dzīvoklis Park Residence dzīvojamajā kompleksā Jūrmalā ir veidots mūsdienīgā dizainā, kas apvieno minimālistiskas formas, siltus koka toņus un pārdomātu apgaismojumu. Telpa ir piepildīta ar gaismu, pateicoties panorāmas logiem un spoguļvirsmām, vizuāli paplašinot interjeru un savienojot to ar apkārtējo dabu.","Virtuve, ēdamistaba un dzīvojamā istaba ir apvienotas vienā telpā — atvērtā, gaišā un funkcionālā. Tumši skapīši, iebūvētās ierīces, kā arī marmora un spīdīgi akcenti rada elegances un kārtības sajūtu. Katra detaļa ir rūpīgi pārdomāta, sākot no integrētā apgaismojuma līdz rūpīgi izvēlētajām mēbelēm.","Guļamistaba un kabinets ir veidoti, uzsverot komfortu un mieru. Maigas tekstūras, nomierinoša krāsu gamma un skats uz zaļo dārzu padara šīs telpas īpaši mājīgas. Interjers rada atmosfēru, kurā ir viegli atpūsties, koncentrēties un vienkārši justies kā mājās."],"ru":["Квартира в жилом комплексе Park Residence в Юрмале оформлена в современном стиле, где сочетаются лаконичность форм, тёплые оттенки дерева и продуманное освещение. Пространство наполнено светом благодаря панорамным окнам и зеркальным поверхностям, которые визуально расширяют интерьер и соединяют его с окружающей природой.","Кухня, столовая и гостиная объединены в единое пространство — открытое, светлое и функциональное. Тёмные фасады, встроенная техника, мраморные и глянцевые акценты создают ощущение элегантности и порядка. Все детали продуманы до мелочей — от встроенной подсветки до тщательно подобранной мебели.","Спальня и рабочая зона оформлены с акцентом на комфорт и тишину. Мягкие текстуры, спокойная цветовая гамма и вид на зелёный сад делают эти пространства особенно уютными. Интерьер создаёт атмосферу, в которой легко расслабиться, сосредоточиться и просто быть дома."]},"details":{"en":["Warm wood tones","Panoramic windows","Mirrored surfaces","Marble and gloss accents"],"lv":["Silti koka toņi","Panorāmas logi","Spoguļvirsmas","Marmora un spīdīgi akcenti"],"ru":["Тёплые оттенки дерева","Панорамные окна","Зеркальные поверхности","Мраморные и глянцевые акценты"]}},{"id":"geneva","type":"house","style":"contemporary","area":110,"cover":"geneva_02","name":{"en":"Geneva","lv":"Ženēva","ru":"Женева"},"title":{"en":"Private house in Geneva","lv":"Privātmāja Ženēvā","ru":"Частный дом в Женеве"},"loc":{"en":"Geneva, Switzerland","lv":"Ženēva, Šveice","ru":"Женева, Швейцария"},"desc":{"en":["This private home design project features a contemporary style with an emphasis on natural materials and thoughtful functionality. Warm wood tones combine with deep, dark surfaces to create an atmosphere of comfort and understated elegance.","The interior boasts a thoughtful layout: work areas, storage systems, and seating areas are harmoniously integrated into the space. Soft, subdued lighting highlights textures and makes the space comfortable for daily use.","Each element is designed to combine aesthetics and practicality. Clean lines, minimalist decor, and high-quality materials create a modern, balanced, and inviting living environment."],"lv":["Šis privātmājas dizaina projekts ir veidots mūsdienīgā stilā ar uzsvaru uz dabīgiem materiāliem un pārdomātu funkcionalitāti. Siltie koka toņi apvienojumā ar dziļām, tumšām virsmām rada komforta un neuzkrītošas elegances atmosfēru.","Interjers lepojas ar pārdomātu plānojumu: darba zonas, uzglabāšanas sistēmas un sēdvietas ir harmoniski integrētas telpā. Maigs, klusināts apgaismojums izceļ tekstūras un padara telpu ērtu ikdienas lietošanai.","Katrs elements ir veidots, lai apvienotu estētiku un praktiskumu. Tīras līnijas, minimālistisks dekors un augstas kvalitātes materiāli rada modernu, līdzsvarotu un aicinošu dzīves vidi."],"ru":["Дизайн-проект частного дома выполнен в современном стиле с акцентом на натуральные материалы и продуманную функциональность. Тёплые древесные оттенки сочетаются с глубокими тёмными поверхностями, создавая атмосферу уюта и сдержанной элегантности.","Интерьер отличается продуманной компоновкой: рабочие зоны, системы хранения и места для отдыха гармонично вписаны в пространство. Мягкое приглушённое освещение подчёркивает текстуры и делает обстановку комфортной для ежедневного использования.","Каждый элемент оформлен так, чтобы объединять эстетику и практичность. Чистые линии, минимализм в декоре и качественные материалы формируют современную, сбалансированную и уютную среду для жизни."]},"details":{"en":["Warm wood tones","Deep dark surfaces","Integrated storage systems","Soft, subdued lighting"],"lv":["Silti koka toņi","Dziļas, tumšas virsmas","Integrētas uzglabāšanas sistēmas","Maigs, klusināts apgaismojums"],"ru":["Тёплые оттенки дерева","Глубокие тёмные поверхности","Встроенные системы хранения","Мягкое приглушённое освещение"]}},{"id":"valdemara","type":"apartment","style":"classic","area":60,"cover":"valdemara_06","name":{"en":"Valdemāra iela","lv":"Valdemāra iela","ru":"Valdemāra iela"},"title":{"en":"Apartment on Valdemāra iela","lv":"Dzīvoklis Valdemāra ielā","ru":"Квартира на Valdemāra iela"},"loc":{"en":"Valdemāra Street, Riga","lv":"Valdemāra iela, Rīga","ru":"Valdemāra iela, Рига"},"desc":{"en":["This project on Valdemāra Street in Riga embodies classic elegance with a contemporary twist. A light palette, soft textures, and thoughtful details create a sense of spaciousness and comfort, as if the space is filled with air and light. Subtle shades of beige, pearl, and powder harmonize with accents of deep purple, adding expressiveness and character to the interior.","The kitchen exudes understated luxury: minimalist cabinetry, refined lines, and delicate tactile materials create a warm, homely atmosphere. Wine-colored armchairs by the window create a striking accent, combining aesthetics and comfort. This space invites you to spend mornings over a cup of coffee, enjoying the soft daylight and the thoughtful harmony of the space.","The bedroom and nursery maintain a sense of calm and light. Pastel colors, soft textiles, and sophisticated lighting create an atmosphere of relaxation and privacy. Every element — from the texture of the walls to the elegant lamps — is meticulously crafted to emphasize individuality and create a home where every detail creates a sense of harmony, comfort, and refined beauty."],"lv":["Šis projekts Valdemāra ielā Rīgā iemieso klasisku eleganci ar mūsdienīgu pieskaņu. Gaiša palete, maigas tekstūras un pārdomātas detaļas rada plašuma un komforta sajūtu, it kā telpa būtu piepildīta ar gaisu un gaismu. Izsmalcināti bēša, perlamutra un pūdera toņi harmonizē ar dziļi violetiem akcentiem, piešķirot interjeram izteiksmīgumu un raksturu.","Virtuve ir veidota neuzkrītošas greznības garā: vienkāršas fasādes, izsmalcinātas līnijas un mīksti, taustāmi materiāli rada siltu, mājīgu atmosfēru. Vīna krāsas atpūtas krēsli pie loga kļūst par spilgtu akcentu, apvienojot estētiku un komfortu. Tā ir lieliska vieta, kur pavadīt rītus pie kafijas tases, baudot maigo dienasgaismu un telpas pārdomāto harmoniju.","Guļamistabā un bērnistabā valda miera un viegluma sajūta. Pasteļtoņi, maigi tekstilizstrādājumi un izsmalcināts apgaismojums rada relaksācijas un privātuma atmosfēru. Katrs elements — sākot no sienu tekstūras līdz elegantajām lampām — ir rūpīgi pārdomāts, lai uzsvērtu individualitāti un radītu mājokli, kurā katra detaļa veicina harmonijas, komforta un izsmalcināta skaistuma sajūtu."],"ru":["Проект на улице Valdemāra в Риге — это воплощение классической элегантности в современном прочтении. Светлая палитра, мягкие текстуры и продуманные детали создают ощущение простора и уюта, словно пространство наполнено воздухом и светом. Благородные оттенки бежевого, жемчужного и пудрового гармонируют с акцентами глубокого фиолетового, добавляя интерьеру выразительности и характера.","Кухня выполнена в духе сдержанной роскоши: лаконичные фасады, утончённые линии и нежные тактильные материалы создают атмосферу домашнего тепла. Винные кресла у окна становятся ярким акцентом, объединяющим эстетику и комфорт. Здесь хочется проводить утренние часы за чашкой кофе, наслаждаясь мягким дневным светом и продуманной гармонией пространства.","В спальне и детской сохраняется ощущение спокойствия и лёгкости. Пастельные тона, мягкий текстиль и изысканное освещение формируют атмосферу отдыха и уединения. Каждый элемент — от фактуры стен до изящных светильников — продуман до мелочей, чтобы подчеркнуть индивидуальность и создать дом, где каждая деталь работает на ощущение гармонии, уюта и утончённой красоты."]},"details":{"en":["Beige, pearl and powder palette","Deep purple accents","Wine-coloured armchairs","Soft textiles"],"lv":["Bēša, perlamutra un pūdera toņi","Dziļi violeti akcenti","Vīna krāsas atpūtas krēsli","Mīksts tekstils"],"ru":["Бежевый, жемчужный и пудровый","Акценты глубокого фиолетового","Кресла винного цвета","Мягкий текстиль"]}},{"id":"marijas","type":"apartment","style":"contemporary","area":31,"cover":"marijas_00","name":{"en":"Marijas iela","lv":"Marijas iela","ru":"Marijas iela"},"title":{"en":"Studio apartment on Marijas iela","lv":"Studijas dzīvoklis Marijas ielā","ru":"Квартира-студия на Marijas iela"},"loc":{"en":"Marijas iela, Riga","lv":"Marijas iela, Rīga","ru":"Marijas iela, Рига"},"desc":{"en":["This 31 sq m studio apartment is located in the heart of Riga. The main objective was to create a bright, functional, and visually spacious interior in a compact space. The concept is based on a calm, natural palette, a combination of warm wood textures, soft beige tones, and minimalist gray-blue facades, creating a cozy and modern space.","The studio’s layout is designed to combine several functional areas: the kitchen, dining area, living room, and bedroom. The compact kitchen with integrated appliances flows seamlessly into a small dining area, while upholstered furniture creates a comfortable seating area. Extensive storage systems are integrated into the space’s architecture, maintaining a sense of order and minimalism.","The bedroom continues the project’s overall aesthetic: soft textures, warm accents, and subtle lighting create an atmosphere of calm and comfort. Mirrors, built-in closets, and a compact work area help maximize every square meter while maintaining the lightness and harmony of the interior."],"lv":["Šis 31 kvadrātmetru lielais studijas tipa dzīvoklis atrodas pašā Rīgas sirdī. Galvenais mērķis bija radīt gaišu, funkcionālu un vizuāli plašu interjeru kompaktā telpā. Koncepcijas pamatā ir mierīga, dabiska palete, siltu koka tekstūru, maigu bēšu toņu un minimālistisku pelēkzilu fasāžu kombinācija, radot mājīgu un modernu telpu.","Studijas plānojums ir veidots tā, lai apvienotu vairākas funkcionālās zonas: virtuvi, ēdamzonu, dzīvojamo istabu un guļamistabu. Kompaktā virtuve ar integrētām ierīcēm nemanāmi saplūst ar nelielu ēdamzonu, savukārt mīkstās mēbeles rada ērtu atpūtas zonu. Telpas arhitektūrā ir integrētas plašas uzglabāšanas sistēmas, saglabājot kārtības un minimālisma sajūtu.","Guļamistaba turpina projekta kopējo estētiku: maigas tekstūras, silti akcenti un smalks apgaismojums rada miera un komforta atmosfēru. Spoguļi, iebūvētie skapji un kompakta darba zona palīdz maksimāli izmantot katru kvadrātmetru, vienlaikus saglabājot interjera vieglumu un harmoniju."],"ru":["Проект этой студии площадью 31 м² расположен в самом центре Риги. Основной задачей стало создание светлого, функционального и визуально просторного интерьера на небольшой площади. В основе концепции — спокойная натуральная палитра, сочетание тёплых древесных текстур, мягких бежевых оттенков и лаконичных серо-голубых фасадов, что делает пространство уютным и современным.","Планировка студии продумана так, чтобы объединить несколько функциональных зон: кухню, обеденную группу, гостиную и спальню. Компактная кухня со встроенной техникой плавно переходит в небольшую столовую зону, а мягкая мебель формирует комфортное место для отдыха. Большие системы хранения интегрированы в архитектуру пространства, позволяя сохранить ощущение порядка и минимализма.","В спальне продолжена общая эстетика проекта: мягкие текстуры, тёплые акценты и деликатное освещение создают атмосферу спокойствия и уюта. Зеркала, встроенные шкафы и компактная рабочая зона помогают максимально эффективно использовать каждый метр, сохраняя при этом лёгкость и гармонию интерьера."]},"details":{"en":["Calm natural palette","Warm wood with grey-blue fronts","Integrated storage systems","Compact kitchen with built-in appliances"],"lv":["Mierīga, dabiska palete","Silts koks un pelēkzilas fasādes","Integrētas uzglabāšanas sistēmas","Kompakta virtuve ar iebūvētu tehniku"],"ru":["Спокойная натуральная палитра","Тёплое дерево и серо-голубые фасады","Встроенные системы хранения","Компактная кухня со встроенной техникой"]}}],"images":{"bergi":["bergi_00","bergi_01","bergi_02","bergi_03","bergi_04","bergi_05","bergi_06","bergi_07","bergi_08","bergi_09","bergi_10","bergi_11","bergi_12","bergi_13"],"alberta":["alberta_00","alberta_01","alberta_03","alberta_04","alberta_05","alberta_06","alberta_07","alberta_08","alberta_09","alberta_10","alberta_11","alberta_12","alberta_13"],"ramava":["ramava_00","ramava_01","ramava_02","ramava_03","ramava_04","ramava_05","ramava_06","ramava_07","ramava_08","ramava_09","ramava_10","ramava_11","ramava_12","ramava_13"],"babite":["babite_01","babite_00","babite_02","babite_03","babite_04","babite_05","babite_06","babite_07","babite_08","babite_09","babite_10","babite_11","babite_12","babite_13"],"garupe":["garupe_04","garupe_00","garupe_02","garupe_03","garupe_05","garupe_06","garupe_07","garupe_08","garupe_09","garupe_10"],"dzintari":["dzintari_00","dzintari_02","dzintari_03","dzintari_04","dzintari_05","dzintari_07","dzintari_08","dzintari_09","dzintari_10","dzintari_12","dzintari_13"],"geneva":["geneva_02","geneva_00","geneva_01","geneva_03","geneva_04","geneva_05","geneva_06","geneva_07","geneva_08","geneva_09","geneva_10","geneva_11","geneva_12","geneva_13"],"valdemara":["valdemara_06","valdemara_00","valdemara_02","valdemara_03","valdemara_04","valdemara_05","valdemara_07","valdemara_08","valdemara_09","valdemara_10","valdemara_11","valdemara_12"],"marijas":["marijas_00","marijas_01","marijas_02","marijas_03","marijas_04","marijas_05","marijas_06","marijas_07","marijas_08","marijas_09","marijas_10","marijas_11","marijas_12","marijas_13"]},"ratio":{"alberta_00":1.3341,"alberta_01":1.2761,"alberta_03":1.3341,"alberta_04":1.2579,"alberta_05":1.308,"alberta_06":1.308,"alberta_07":0.6732,"alberta_08":1.3341,"alberta_09":0.7495,"alberta_10":0.7495,"alberta_11":1.5625,"alberta_12":1.3341,"alberta_13":1.3341,"babite_00":1.3333,"babite_01":1.3333,"babite_02":1.3333,"babite_03":1.3333,"babite_04":1.3333,"babite_05":1.3333,"babite_06":1.2022,"babite_07":1.3333,"babite_08":1.4194,"babite_09":1.2055,"babite_10":1.1111,"babite_11":1.1111,"babite_12":1.1282,"babite_13":1.1282,"bergi_00":1.3333,"bergi_01":1.3333,"bergi_02":1.3333,"bergi_03":1.3333,"bergi_04":1.3333,"bergi_05":1.3333,"bergi_06":1.3333,"bergi_07":1.3333,"bergi_08":1.3333,"bergi_09":1.3333,"bergi_10":1.3333,"bergi_11":1.0,"bergi_12":1.3333,"bergi_13":1.3333,"concept_a":1.3197,"concept_b":1.3333,"dzintari_00":1.3333,"dzintari_02":1.3317,"dzintari_03":1.3325,"dzintari_04":1.3325,"dzintari_05":1.3309,"dzintari_07":1.2622,"dzintari_08":0.7355,"dzintari_09":1.2783,"dzintari_10":1.4112,"dzintari_12":1.3341,"dzintari_13":1.3341,"garupe_00":1.3333,"garupe_02":1.3333,"garupe_03":1.3333,"garupe_04":1.3333,"garupe_05":1.3333,"garupe_06":1.3333,"garupe_07":1.3333,"garupe_08":1.0,"garupe_09":1.3333,"garupe_10":1.3333,"geneva_00":1.3333,"geneva_01":1.3333,"geneva_02":1.3333,"geneva_03":1.3333,"geneva_04":1.3333,"geneva_05":1.3333,"geneva_06":1.3333,"geneva_07":1.3333,"geneva_08":1.3333,"geneva_09":1.3333,"geneva_10":1.3333,"geneva_11":1.3333,"geneva_12":1.3333,"geneva_13":1.3333,"marijas_00":1.5267,"marijas_01":0.7495,"marijas_02":1.3269,"marijas_03":0.7395,"marijas_04":0.7509,"marijas_05":1.3366,"marijas_06":1.3025,"marijas_07":0.8959,"marijas_08":0.7627,"marijas_09":0.9518,"marijas_10":0.8277,"marijas_11":0.7455,"marijas_12":0.8205,"marijas_13":0.7791,"ramava_00":1.3333,"ramava_01":1.3333,"ramava_02":1.3333,"ramava_03":1.3333,"ramava_04":1.0,"ramava_05":1.3333,"ramava_06":1.3333,"ramava_07":1.3333,"ramava_08":1.3333,"ramava_09":0.887,"ramava_10":0.89,"ramava_11":1.0,"ramava_12":1.1765,"ramava_13":1.3333,"svc_furn":1.3341,"svc_furn2":0.9978,"svc_furn3":1.1931,"svc_turnkey":1.3333,"svc_turnkey2":1.3341,"valdemara_00":1.3333,"valdemara_02":1.0,"valdemara_03":1.3333,"valdemara_04":1.0,"valdemara_05":1.3333,"valdemara_06":1.3333,"valdemara_07":1.2659,"valdemara_08":1.0,"valdemara_09":1.0,"valdemara_10":1.3333,"valdemara_11":1.3333,"valdemara_12":1.3333}}</script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const UI=D.ui,PR=D.projects,IM=D.images,AR=D.ratio;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+let L='en';try{const s=localStorage.getItem('interial-lang');if(UI[s])L=s}catch(e){}
+const t=k=>UI[L][k]??UI.en[k];
+const plain=s=>String(s).replace(/\*\*|\*/g,'');
+const IDS=['studio','services','projects','process','reviews','contact'];
+const pad=n=>String(n).padStart(2,'0');
+const ROM=['I','II','III','IV'];
+const pic=(n,sizes,alt,eager,pos)=>{const r=AR[n]||1.5;return `<img src="img/s/${n}.webp" srcset="img/s/${n}.webp 900w, img/${n}.webp 1800w" sizes="${sizes}" width="1800" height="${Math.round(1800/r)}" alt="${esc(alt)}" ${eager?'':'loading="lazy"'} decoding="async"${pos?` style="object-position:${pos}"`:''}>`};
+const SVCIMG=['bergi_00','marijas_09','alberta_05','svc_furn','geneva_11'];
+const PROCIMG=['marijas_07','babite_01','bergi_11','alberta_05'];
+const POS={bergi_00:'40% 50%',alberta_00:'50% 40%',garupe_04:'45% 50%'};
+/* markup: *it* **b** → words wrapped for reveal (mode w) or scrub (mode s) */
+function seg(s){const out=[];const re=/\*\*(.+?)\*\*|\*(.+?)\*/g;let i=0,m;while(m=re.exec(s)){if(m.index>i)out.push([s.slice(i,m.index),'']);out.push(m[1]?[m[1],'b']:[m[2],'em']);i=re.lastIndex}if(i<s.length)out.push([s.slice(i),'']);return out}
+function rich(s,mode){let k=0;return seg(s).map(([txt,tag])=>txt.split(/(\s+)/).map(w=>{if(!w)return'';if(/^\s+$/.test(w))return ' ';const inner=tag?`<${tag}>${esc(w)}</${tag}>`:esc(w);if(mode==='s')return `<span class="sw">${inner}</span>`;if(mode==='w')return `<span class="w"><span style="--d:${k++}">${inner}</span></span>`;return inner}).join('')).join('')}
+
+let lenis=null;
+const SY=()=>window.scrollY;
+function go(y){lenis?lenis.scrollTo(y,{immediate:true,force:true}):window.scrollTo(0,y)}
+function to(el){if(!el)return;const y=el.getBoundingClientRect().top+SY();lenis?lenis.scrollTo(y,{duration:1.8}):window.scrollTo({top:y,behavior:RM?'auto':'smooth'})}
+
+
+document.addEventListener('click',e=>{const b=e.target.closest('.wl .wh');if(!b||innerWidth>900)return;const it=b.parentElement;const o=!it.classList.contains('open');it.parentElement.querySelectorAll('.wi.open').forEach(x=>{x.classList.remove('open');x.querySelector('.wh').setAttribute('aria-expanded','false')});if(o){it.classList.add('open');b.setAttribute('aria-expanded','true')}});
+document.addEventListener('scroll',e=>{const ol=e.target;if(!ol||ol.id!=='guar')return;const li=ol.children;if(!li.length)return;const w=li[0].getBoundingClientRect().width+12;const k=Math.round(ol.scrollLeft/w);const end=ol.scrollLeft+ol.clientWidth>=ol.scrollWidth-4;const idx=end?li.length-1:k;document.querySelectorAll('#guBar i').forEach((x,i)=>x.classList.toggle('on',i===idx))},true);
+function fitCards(){const st=document.querySelector('.cstage');if(!st)return;const cs=st.querySelectorAll('.card');if(innerWidth>900){cs.forEach(c=>c.style.height='');return}cs.forEach(c=>c.style.height='auto');let h=0;cs.forEach(c=>h=Math.max(h,c.offsetHeight));cs.forEach(c=>c.style.height=h+'px')}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitCards);addEventListener('resize',()=>{clearTimeout(window._fc);window._fc=setTimeout(fitCards,150)});addEventListener('load',fitCards);
+function fitOdo(){document.querySelectorAll('.od').forEach(od=>{od.querySelectorAll('.col').forEach(c=>{const m=document.createElement('span');m.style.cssText='position:absolute;visibility:hidden;white-space:nowrap';m.textContent=c.dataset.v;od.appendChild(m);c.style.width=m.getBoundingClientRect().width+'px';m.remove()})})}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitOdo);addEventListener('resize',()=>{clearTimeout(window._fo);window._fo=setTimeout(fitOdo,150)});
+function odo(n){const s=String(n);return [...s].map(d=>`<span class="col" data-v="${+d}">${Array.from({length:20},(_,j)=>`<span>${j%10}</span>`).join('')}</span>`).join('')}
+function render(){
+ document.documentElement.lang=L;document.title=t('metaTitle');
+ $$('[data-t]').forEach(e=>{const v=t(e.dataset.t);if(v!=null)e.textContent=plain(v)});
+ $$('[data-h]').forEach(e=>{e.innerHTML=rich(t(e.dataset.h),'w');e.classList.toggle('in',e.id==='heroT'&&document.documentElement.classList.contains('open'))});
+ $$('#home [data-sw]').forEach(e=>{e.innerHTML=rich(t(e.dataset.sw),'s')});
+ const nl=t('nav').map((n,i)=>`<a href="#${IDS[i]}">${esc(n)}</a>`).join('');
+ $('#nav').innerHTML=nl;$('#mnav').innerHTML=t('nav').map((n,i)=>`<a href="#${IDS[i]}">${esc(n)}</a>`).join('');$('#fnav').innerHTML=t('nav').map((n,i)=>`<a href="#${IDS[i]}">${esc(n)}</a>`).join('');
+ const lb=['en','lv','ru'].map(l=>`<button type="button" data-l="${l}" aria-pressed="${l===L}">${l.toUpperCase()}</button>`).join('');
+ $('#lang').innerHTML=lb;$('#mlang').innerHTML=lb;$('#navCta').textContent=t('navCta');
+ {const f=t('fb');const nm=t('founder').split(' ');$('#fb').innerHTML=`<span class="my" data-r>${esc(f.myName)}</span><h3 class="nm" data-h2>${rich(nm[0]+' *'+nm.slice(1).join(' ')+'*','w')}</h3><div class="role" data-r>${esc(t('founderRole'))}</div><p class="lead" data-r>${rich(f.lead)}</p><dl class="facts" data-r style="margin:0">${f.facts.map((x,i)=>`<div><dt><i>${ROM[i]}</i>${esc(x[0])}</dt><dd>${esc(x[1])}</dd></div>`).join('')}</dl><div class="body" data-r>${f.body.map(p=>`<p>${rich(p)}</p>`).join('')}</div><div class="close" data-r><p>${rich(f.closing)}</p><span class="sg">${esc(t('founder'))}</span></div>`}
+ $('#stats').innerHTML=t('stats').map(([n,l])=>`<div class="fg" data-r><div class="od" aria-label="${esc(n)}">${odo(parseInt(n))}<sup>+</sup></div><p>${esc(l)}</p></div>`).join('');fitOdo();
+ const S=t('services');const mq=S.map(s=>`<span>${esc(s[0])}</span>`).join('');
+ $('#mq1').innerHTML=mq+mq;$('#mq2').innerHTML=mq+mq;
+ $('#svcList').innerHTML=S.map((s,i)=>`<li data-i="${i}"${i===0?' class="act"':''}><img class="mc" src="img/s/${SVCIMG[i]}.webp" alt="" loading="lazy"><button class="row" type="button" aria-expanded="false"><span class="i">${pad(i+1)}</span><span><h3>${esc(s[0])}</h3><span class="sh">${esc(s[1])}</span></span><span class="x" aria-hidden="true"></span></button><div class="mo"><div><div class="in2"><p>${esc(s[2])}</p><a class="ul" href="#contact">${esc(t('heroCta2'))} →</a></div></div></div></li>`).join('');
+ if(!$('#sframe img'))$('#sframe').insertAdjacentHTML('afterbegin',SVCIMG.map((n,i)=>pic(n,'40vw','',false).replace('<img',`<img data-i="${i}"${i===0?' class="on"':''}`)).join(''));
+ if(!$('#pv img'))$('#pv').innerHTML=SVCIMG.map((n,i)=>`<img data-i="${i}" src="img/s/${n}.webp" alt="">`).join('');
+ // projects horizontal
+ const H=[56,64,50,60,54,62,52,60,56],CL=['','hi','lo','','hi','lo','','hi','lo'];
+ $('#pmh').innerHTML=`<div class="eb"><i>V.</i><span>${esc(t('projectsLabel'))}</span></div><h2 class="hd2">${rich(t('projectsTitle'))}</h2><p>${esc(t('projectsIntro'))}</p>`;
+ $('#ptrack').innerHTML=`<div class="pi"><div class="eb"><i>V.</i><span>${esc(t('projectsLabel'))}</span></div><h2>${rich(t('projectsTitle'))}</h2><p>${esc(t('projectsIntro'))}</p><div class="hint"><i></i>${esc(t('dragHint'))}</div></div>`+
+  PR.map((p,i)=>{const a=(AR[p.cover]||1.4);const ar=i%3===1?0.8:Math.min(a,1.5);return `<a class="pk ${CL[i]}" href="#project-${p.id}" style="--h:${H[i]}vh;--a:${ar}"><span class="no">${pad(i+1)} / 09</span><span class="mt">${esc(t(p.type==='house'?'house':'apartment'))} · ${p.area} m²</span><div class="ph">${pic(p.cover,'(max-width:900px) 80vw, 60vw',p.title[L],false,POS[p.cover])}</div><span class="nm">${esc(p.name[L])}</span></a>`}).join('')+
+  `<div class="pend"><h3>${rich(t('allProjectsCta'))}</h3><a class="btn solid mag" href="#contact"><span>${esc(t('navCta'))}</span><span class="ar"></span></a></div>`;
+ $('#cards').innerHTML='<div class="cstage">'+t('process').map((s,i)=>`<article class="card c${i}" style="--i:${i}"><div class="cin"><div class="txt"><span class="n">${pad(i+1)}<i>${ROM[i]}</i></span><h3>${esc(s[0])}</h3><ul>${s[1].map(b=>`<li>${esc(b)}</li>`).join('')}</ul></div><div class="ph">${pic(PROCIMG[i],'(max-width:900px) 92vw, 45vw','',false)}</div></div></article>`).join('')+`<div class="cprog" aria-hidden="true"><b id="cpn">01</b><span class="bar"><i id="cpb"></i></span><span>${pad(t('process').length)}</span></div></div>`;fitCards();
+ const W=t('why');
+ $('#up1').textContent=W[0][0];$('#up2').textContent=W[1][0];$('#w1h').textContent=W[0][2];$('#w1p').textContent=W[0][3];$('#w2h').textContent=W[1][2];$('#w2p').textContent=W[1][3];
+ $('#wlist').innerHTML=W.slice(2).map((w,i)=>`<div data-r class="wi${i?'':' open'}"><button class="wh" type="button" aria-expanded="${i?'false':'true'}"><span class="k">${pad(i+3)}</span><h3>${esc(w[2])}</h3><span class="pl" aria-hidden="true"></span></button><div class="ex"><p>${esc(w[3])}</p></div></div>`).join('');
+ $('#guar').innerHTML=t('guarantees').map((g,i)=>`<li data-r><span class="r">${ROM[i]}</span><h3>${esc(g[0])}</h3><p>${esc(g[1])}</p></li>`).join('');{const gb=$('#guBar');if(gb)gb.innerHTML=t('guarantees').map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}
+ $('#costF').innerHTML=t('costFactors').map((f,i)=>`<li data-r><i>${pad(i+1)}</i><span>${esc(f)}</span></li>`).join('');
+ $('#qfull').textContent=t('quote');
+ $('#dtC').textContent=L==='ru'?'Контакт':L==='lv'?'Kontaktpersona':'Contact';$('#dtS').textContent=L==='ru'?'Студия':L==='lv'?'Studija':'Studio';
+ $('#cmp .bef').alt=t('concept')+' — '+t('crCaption');$('#cmp .aft').alt=t('realization')+' — '+t('crCaption');$('#cmp').setAttribute('aria-label',t('drag'));
+ $('#fwm').innerHTML=[...'INTERIAL'].map((c,i)=>`<span style="--d:${i}">${c}</span>`).join('');
+ $('#pl .wm').innerHTML=[...'INTERIAL'].map((c,i)=>`<span style="animation-delay:${.25+i*.06}s">${c}</span>`).join('');
+ if(document.body.classList.contains('pview')&&curP)renderProject(curP);
+ observe();layout();
+}
+
+/* reveals */
+let io;
+function observe(){io&&io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.classList.add('in');io.unobserve(el);if(el.classList.contains('fg'))el.querySelectorAll('.col').forEach((c,j)=>{c.style.transitionDelay=(j*.12)+'s';c.style.transform=`translateY(-${(10+ +c.dataset.v)*5}%)`})}}),{rootMargin:'0px 0px -10% 0px',threshold:.1});
+ $$('[data-r]:not(.in),[data-h]:not(.in):not(#heroT),[data-h2]:not(.in),.fg:not(.in),#fwm:not(.in)').forEach(el=>io.observe(el));}
+
+/* scroll engine */
+let HZ=[],CARDS=[],PAR=[],SWS=[];
+function layout(){
+ HZ=$$('body:not(.pview) #home .hz, body.pview #proj .hz').filter(s=>s.offsetParent!==null).map(sec=>{const tr=sec.querySelector('.tr');const mob=innerWidth<=900;if(mob){sec.style.height='';return null}const w=tr.scrollWidth;sec.style.height=(w-innerWidth+innerHeight)+'px';return{sec,tr,w,bar:sec.querySelector('.bar'),cnt:sec.querySelector('[id$=count],.gcount'),items:[...tr.querySelectorAll('.pk,figure')]}}).filter(Boolean);
+ CARDS=$$('#cards .card');PAR=$$('.par');SWS=$$('[data-sw]');
+}
+let lastY=-1,vel=0;
+function tick(){
+ const y=SY(),vh=innerHeight,vw=innerWidth;vel+=((y-lastY)-vel)*.1;lastY=y;
+ // hero / project opener zoom-out
+ const hero=document.body.classList.contains('pview')?$('#proj .po'):$('#home .hero');
+ if(hero&&document.documentElement.classList.contains('ready')){const p=clamp(y/vh);const fr=hero.querySelector('.fr');fr.style.setProperty('--ci',(p*Math.min(vw*.05,70)).toFixed(1)+'px');fr.style.setProperty('--cr',(p*28).toFixed(1)+'px');fr.querySelector('img').style.setProperty('--hs',(1.04+p*.12).toFixed(3));const c=hero.querySelector('.c');c.style.setProperty('--hy',(-p*vh*.18).toFixed(1)+'px');c.style.setProperty('--ho',(1-p*1.4).toFixed(3))}
+ // horizontal
+ HZ.forEach(h=>{const r=h.sec.getBoundingClientRect();const tot=h.sec.offsetHeight-vh;const p=clamp(-r.top/tot);h.tr.style.transform=`translate3d(${(-p*(h.w-vw)).toFixed(1)}px,0,0)`;h.bar&&h.bar.style.setProperty('--hp',p.toFixed(4));
+  if(r.top<vh&&r.bottom>0){let best=0,bd=1e9;h.items.forEach((it,i)=>{const b=it.getBoundingClientRect();const cx=b.left+b.width/2;const off=(cx-vw/2)/vw;const im=it.querySelector('img');if(im)im.style.transform=`translate3d(${(off*-7).toFixed(2)}%,0,0)`;if(Math.abs(cx-vw/2)<bd){bd=Math.abs(cx-vw/2);best=i}});if(h.cnt)h.cnt.textContent=pad(best+1)}});
+ // stacking cards
+ if(innerWidth<=900&&CARDS.length){const cw=$('#cards'),st=cw.firstChild;const r=cw.getBoundingClientRect();const top=parseFloat(getComputedStyle(st).top)||0;const tot=cw.offsetHeight-st.offsetHeight-top-60;const p=clamp((top-r.top)/tot)*(CARDS.length-1);const ez=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;CARDS.forEach((c,i)=>{const inn=i?ez(clamp(p-(i-1))):1;const cov=ez(clamp(p-i));c.style.transform=`translate3d(${((1-inn)*108).toFixed(2)}%,0,0)`;c.firstChild.style.transform=`scale(${(1-cov*.07).toFixed(4)})`;c.firstChild.style.filter=`brightness(${(1-cov*.22).toFixed(3)})`});const k=Math.min(CARDS.length-1,Math.round(p));const cpn=$('#cpn');if(cpn){const v=pad(k+1);if(cpn.textContent!==v)cpn.textContent=v;$('#cpb').style.transform=`scaleX(${((p+1)/CARDS.length).toFixed(3)})`}}
+ if(innerWidth>900)CARDS.forEach((c,i)=>{const n=CARDS[i+1];if(!n){c.firstChild.style.setProperty('--cs',1);return}const nt=n.getBoundingClientRect().top;const st=100+(i+1)*18;const cov=clamp((vh-nt)/(vh-st));c.firstChild.style.setProperty('--cs',(1-cov*.06).toFixed(4));c.firstChild.style.filter=`brightness(${(1-cov*.18).toFixed(3)})`});
+ // parallax
+ PAR.forEach(el=>{const r=el.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;const p=(r.top+r.height/2-vh/2)/vh;el.firstElementChild.style.transform=`translate3d(0,${(p*-9).toFixed(2)}%,0) scale(1.18)`});
+ // word scrub
+ SWS.forEach(el=>{const r=el.getBoundingClientRect();if(r.top>vh||r.bottom<0)return;const p=clamp((vh*.85-r.top)/(r.height+vh*.35));const ws=el.querySelectorAll('.sw');const k=p*ws.length;ws.forEach((w,i)=>w.style.opacity=(.16+.84*clamp(k-i)).toFixed(3))});
+ // texture numerals
+ ['n20','n80'].forEach(id=>{const el=document.getElementById(id);if(!el)return;const r=el.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;el.style.setProperty('--bp',(clamp((r.top+r.height)/(vh+r.height))*100).toFixed(1)+'%')});
+ // final cta circle
+ const fc=$('#fc');if(fc&&fc.offsetParent){const r=fc.getBoundingClientRect();const pin2=fc.offsetHeight>vh*1.05;const p=pin2?clamp(-r.top/(fc.offsetHeight-vh)):clamp((vh-r.top)/(vh*.85));const r0=pin2?9:20;fc.style.setProperty('--cr',(r0+p*(89-r0)).toFixed(2)+'%');fc.style.setProperty('--cs',(1.25-p*.23).toFixed(3));fc.classList.toggle('lit',p>.42)}
+ // header
+ const hd=$('#hd');const solid=y>vh*.85&&!document.body.classList.contains('menu');hd.classList.toggle('solid',solid);
+ if(!document.body.classList.contains('menu')){if(y>vh&&vel>2)hd.classList.add('hide');else if(vel<-2||y<vh)hd.classList.remove('hide')}
+ requestAnimationFrame(tick);
+}
+
+/* services hover preview */
+const pv=$('#pv');let mx=0,my=0,px=0,py=0,pvi=-1,zz=10;
+let sfz=10;function sOn(i){const im=$(`#sframe img[data-i="${i}"]`);if(!im||im.classList.contains('top'))return;$$('#sframe img').forEach(x=>x.classList.remove('top'));im.classList.remove('on');im.style.zIndex=++sfz;void im.offsetWidth;im.classList.add('on','top');$('#stag').textContent=pad(+i+1);$$('#svcList li').forEach(l=>l.classList.toggle('act',l.dataset.i==i))}
+document.addEventListener('pointerover',e=>{const li=e.target.closest('#svcList li');if(li)sOn(li.dataset.i)});document.addEventListener('focusin',e=>{const li=e.target.closest('#svcList li');if(li)sOn(li.dataset.i)});
+document.addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;const li=null&&e.target.closest('#svcList li');if(li&&e.pointerType==='mouse'){pv.classList.add('on');const i=+li.dataset.i;if(i!==pvi){pvi=i;const im=pv.querySelector(`img[data-i="${i}"]`);im.classList.remove('on');im.style.zIndex=++zz;void im.offsetWidth;im.classList.add('on')}}else{pv.classList.remove('on');pvi=-1}
+ const pk=e.target.closest('.pk,.gal figure,.nx');cur.classList.toggle('big',!!pk&&e.pointerType==='mouse');if(pk)curL.textContent=pk.matches('.gal figure')?t('view'):pk.matches('.nx')?t('next').split(' ')[0]:t('view')});
+const cur=$('#cur'),curL=$('#curL');let cx=0,cy=0;
+(function mv(){px+=(mx-px)*.12;py+=(my-py)*.12;const rot=clamp((mx-px)*.04,-8,8);pv.style.transform=`translate3d(${px+30}px,${py-160}px,0) rotate(${rot}deg)`;cx+=(mx-cx)*.2;cy+=(my-cy)*.2;cur.style.transform=`translate3d(${cx}px,${cy}px,0)`;requestAnimationFrame(mv)})();
+document.addEventListener('click',e=>{const b=e.target.closest('#svcList .row');if(!b)return;const li=b.parentElement,o=!li.classList.contains('open');li.classList.toggle('open',o);b.setAttribute('aria-expanded',o);setTimeout(()=>{lenis&&lenis.resize();layout()},950)});
+
+/* magnetic */
+document.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;$$('.mag').forEach(b=>{const r=b.getBoundingClientRect();const dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);const d=Math.hypot(dx,dy);if(d<r.width*.8){b.style.transform=`translate(${dx*.18}px,${dy*.25}px)`}else if(b.style.transform)b.style.transform=''})});
+
+/* compare */
+const cmp=$('#cmp');let drag=false,touched=false;
+function setP(p){p=clamp(p,2,98);cmp.style.setProperty('--p',p+'%');cmp.setAttribute('aria-valuenow',Math.round(p))}
+function fromX(x){const r=cmp.getBoundingClientRect();setP((x-r.left)/r.width*100)}
+cmp.addEventListener('pointerdown',e=>{drag=touched=true;cmp.setPointerCapture(e.pointerId);fromX(e.clientX)});
+cmp.addEventListener('pointermove',e=>{if(drag)fromX(e.clientX);else if(e.pointerType==='mouse'&&touched)fromX(e.clientX)});
+['pointerup','pointercancel'].forEach(ev=>cmp.addEventListener(ev,()=>drag=false));
+cmp.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')touched=true});
+cmp.addEventListener('keydown',e=>{const v=+cmp.getAttribute('aria-valuenow');if(e.key==='ArrowLeft'){setP(v-4);e.preventDefault()}if(e.key==='ArrowRight'){setP(v+4);e.preventDefault()}});
+new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting&&!RM){o.disconnect();let t0=null;const f=now=>{if(touched)return;t0??=now;const k=(now-t0)/3000;if(k>=1){setP(50);return}setP(50-Math.sin(k*Math.PI*2)*24);requestAnimationFrame(f)};setTimeout(()=>requestAnimationFrame(f),500)}})},{threshold:.5}).observe(cmp);
+
+/* menu */
+function menu(o){document.body.classList.toggle('menu',o);$('#mm').classList.toggle('open',o);$('#mm').setAttribute('aria-hidden',!o);$('#burger').setAttribute('aria-expanded',o);lenis&&(o?lenis.stop():lenis.start())}
+$('#burger').addEventListener('click',()=>menu(!document.body.classList.contains('menu')));
+document.addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;L=b.dataset.l;try{localStorage.setItem('interial-lang',L)}catch(err){}render();toast(L.toUpperCase())});
+
+/* project page */
+let curP=null;
+function renderProject(id){
+ const i=PR.findIndex(p=>p.id===id);if(i<0)return false;const p=PR[i],nx=PR[(i+1)%PR.length],pv2=PR[(i-1+PR.length)%PR.length];curP=id;
+ const d=p.desc[L];const list=IM[p.id];const nm=p.name[L].split(' ');const nmH=nm.length>1?`${esc(nm[0])} <em>${esc(nm.slice(1).join(' '))}</em>`:`<em>${esc(nm[0])}</em>`;
+ $('#proj').innerHTML=`<section class="po"><div class="fr"><img src="img/${p.cover}.webp" alt="${esc(p.title[L])}"${POS[p.cover]?` style="object-position:${POS[p.cover]}"`:''}></div><a class="bk ul" href="#projects">← ${esc(t('back'))}</a><div class="c"><div class="eb"><i>${pad(i+1)} / 09</i><span>${esc(t(p.type==='house'?'house':'apartment'))} · ${p.area} m² · ${esc(t(p.style))}</span></div><h1>${nmH}</h1></div></section>
+ <section class="pa"><div class="wrap g"><div class="eb"><i>I.</i><span>${esc(t('aboutProject'))}</span></div><p class="ld" data-sw="1">${rich(d[0],'s')}</p>
+ <dl class="meta" data-r style="margin:0"><div><dt>${esc(t('location'))}</dt><dd>${esc(p.loc[L])}</dd></div><div><dt>${esc(t('area'))}</dt><dd class="n">${p.area} m²</dd></div><div><dt>${esc(t('styleL'))}</dt><dd><em>${esc(t(p.style))}</em></dd></div></dl>
+ <div class="rs" data-r>${d.slice(1).map(x=>`<p>${esc(x)}</p>`).join('')}</div>
+ <div class="dt" data-r><h4>${esc(t('details'))}</h4><ul>${p.details[L].map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div style="margin-top:34px"><a class="btn mag" href="#contact"><span>${esc(t('similar'))}</span><span class="ar"></span></a></div></div></div></section>
+ <section class="hz gal dk" aria-label="${esc(t('gallery'))}"><div class="pin"><div class="tr"><div class="gi"><div class="eb"><i>II.</i><span>${esc(t('gallery'))}</span></div><h2>${nmH}</h2><p>${list.length} · ${esc(t('dragHint'))}</p></div>${list.map((n,j)=>`<figure data-g="${j}" style="--a:${(AR[n]||1.4).toFixed(3)}">${pic(n,'(max-width:900px) 86vw, 70vw',p.title[L]+' — '+(j+1),j<3)}<figcaption>${pad(j+1)}</figcaption></figure>`).join('')}</div><div class="bar"><span class="gcount">01</span><span class="ln"><i></i></span><span>${pad(list.length)}</span></div></div></section>
+ <a class="nx" href="#project-${nx.id}"><div class="ph">${pic(nx.cover,'100vw',nx.title[L],false,POS[nx.cover])}</div><span class="c"><span>${esc(t('next'))}</span><b>${esc(nx.name[L])}</b><i>${esc(t(nx.type==='house'?'house':'apartment'))} · ${nx.area} m²</i></span></a>
+ <div class="pn"><a class="ul" href="#project-${pv2.id}">← ${esc(t('prev'))}: ${esc(pv2.name[L])}</a><a class="ul" href="#projects">${esc(t('back'))}</a></div>`;
+ requestAnimationFrame(()=>requestAnimationFrame(()=>$('#proj .po')?.classList.add('in')));
+ return true;
+}
+/* lightbox */
+let gl=[],gi=0;
+function lbShow(){const n=gl[gi];const im=$('#lbi');im.classList.add('sw2');const ni=new Image();ni.src=`img/${n}.webp`;ni.onload=()=>{im.src=ni.src;im.alt=PR.find(p=>p.id===curP).title[L]+' — '+(gi+1);im.classList.remove('sw2')};$('#lbc').textContent=pad(gi+1)+' / '+pad(gl.length)}
+function lbOpen(i){gl=IM[curP];gi=i;$('#lb').classList.add('open');lbShow();lenis&&lenis.stop();$('#lbx').focus()}
+function lbClose(){$('#lb').classList.remove('open');lenis&&lenis.start()}
+let downX=0;document.addEventListener('pointerdown',e=>downX=e.clientX);
+document.addEventListener('click',e=>{const f=e.target.closest('.gal figure');if(f&&Math.abs(e.clientX-downX)<6)lbOpen(+f.dataset.g)});
+$('#lbx').onclick=lbClose;$('#lbp').onclick=()=>{gi=(gi-1+gl.length)%gl.length;lbShow()};$('#lbn').onclick=()=>{gi=(gi+1)%gl.length;lbShow()};
+document.addEventListener('keydown',e=>{if($('#lb').classList.contains('open')){if(e.key==='Escape')lbClose();if(e.key==='ArrowRight')$('#lbn').click();if(e.key==='ArrowLeft')$('#lbp').click()}else if(e.key==='Escape'&&document.body.classList.contains('menu'))menu(false)});
+let sx=null;$('#lb').addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});$('#lb').addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)(dx<0?$('#lbn'):$('#lbp')).click();sx=null});
+
+/* routing */
+const cu=$('#cu');let busy=false;
+function curtain(label,fn){if(RM||busy){fn();return}busy=true;$('#cuT').textContent=label||'INTERIAL';cu.className='cu cover';setTimeout(()=>{fn();setTimeout(()=>{cu.className='cu leave';setTimeout(()=>{cu.className='cu';busy=false},950)},120)},850)}
+function route(first){
+ const h=location.hash.slice(1);const m=h.match(/^project-([a-z]+)$/);if(document.body.classList.contains('menu'))menu(false);
+ if(m){const p=PR.find(x=>x.id===m[1]);if(!p)return;const run=()=>{renderProject(m[1]);document.body.classList.add('pview');go(0);observe();layout();SWS=$$('[data-sw]')};first?run():curtain(p.name[L],run);return}
+ const wasP=document.body.classList.contains('pview');const target=h&&document.getElementById(h);
+ if(wasP){curtain('INTERIAL',()=>{document.body.classList.remove('pview');$('#proj').innerHTML='';observe();layout();go(target?target.getBoundingClientRect().top+SY():0)})}
+ else if(target&&!first)to(target);else if(target&&first)setTimeout(()=>go(target.getBoundingClientRect().top+SY()),80);
+}
+addEventListener('hashchange',()=>route(false));
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const h=a.getAttribute('href');if(h===location.hash){e.preventDefault();if(document.body.classList.contains('menu'))menu(false);if(h.startsWith('#project-'))return;if(document.body.classList.contains('pview'))route(false);else to(document.getElementById(h.slice(1)))}});
+
+/* form */
+$('#form').addEventListener('submit',e=>{e.preventDefault();const n=$('#fN').value.trim(),ph=$('#fP').value.trim(),em=$('#fE').value.trim(),msg=$('#fM').value.trim(),out=$('#fmsg');const emOk=!em||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em);
+ if(!n||(!ph&&!em)||!emOk){out.className='msg err';out.textContent=t('invalid');(!n?$('#fN'):!emOk?$('#fE'):$('#fP')).focus();return}
+ const body=`${t('fName')}: ${n}\n${t('fPhone')}: ${ph||'—'}\n${t('fEmail')}: ${em||'—'}\n\n${t('fMsg')}:\n${msg||'—'}`;
+ out.className='msg ok';out.innerHTML=`<div>${esc(t('sent'))}</div><pre>${esc(body)}</pre><button type="button" class="ul" id="cp">${esc(t('copy'))}</button>`;
+ $('#cp').onclick=async()=>{try{await navigator.clipboard.writeText('To: siainterial@gmail.com\n\n'+body);toast(t('copied'))}catch(err){}};
+ try{const a=document.createElement('a');a.href=`mailto:siainterial@gmail.com?subject=${encodeURIComponent('INTERIAL — '+n)}&body=${encodeURIComponent(body)}`;a.click()}catch(err){}});
+function toast(s){const el=$('#toast');el.textContent=s;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),1600)}
+
+/* boot */
+if(window.Lenis&&!RM&&!matchMedia('(pointer:coarse)').matches){lenis=new Lenis({lerp:.075,wheelMultiplier:.9});const raf=tt=>{lenis.raf(tt);requestAnimationFrame(raf)};requestAnimationFrame(raf)}
+render();route(true);
+addEventListener('resize',()=>{clearTimeout(layout.t);layout.t=setTimeout(layout,150)});
+addEventListener('load',layout);
+const pl=$('#pl');const hi=$('#heroImg');
+function reveal(skip){document.documentElement.classList.add('open');if(skip)document.documentElement.classList.add('ready');else setTimeout(()=>document.documentElement.classList.add('ready'),1950);$$('#home .hero [data-h]').forEach(e=>e.classList.add('in'))}
+function arch(p){const vw=innerWidth,vh=innerHeight,w=Math.min(vw*.26,300,vh*.34),h=w*1.5,l=(vw-w)/2,t=(vh-h)/2-vh*.02,b=vh-t-h;
+ const pa=$('#parc');pa.style.cssText=`left:${l}px;top:${t}px;width:${w}px;height:${h}px;border-radius:${w/2}px ${w/2}px 0 0`;
+ $('#ptop').style.top=(t-70)+'px';$('#pbot').style.top=(t+h+26)+'px';
+ const fill=t+h*(1-p);pl.style.setProperty('--clip',`inset(${fill.toFixed(1)}px ${l.toFixed(1)}px ${b.toFixed(1)}px ${l.toFixed(1)}px round ${p>.66?w/2:0}px ${p>.66?w/2:0}px 0 0)`);return{w,h,l,t,b}}
+if(RM){pl.classList.add('gone');reveal(true);$$('[data-h]').forEach(e=>e.classList.add('in'))}
+else{lenis&&lenis.stop();let st=performance.now(),loaded=false;hi.complete?loaded=true:hi.addEventListener('load',()=>loaded=true);setTimeout(()=>loaded=true,3500);
+ (function pf(now){const k=clamp((now-st)/2200);const e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;const v=Math.round((loaded?e:Math.min(e,.86))*100);$('#plN').textContent=String(v).padStart(2,'0');const g=arch(v/100);
+  if(v<100)requestAnimationFrame(pf);else{const r=g;pl.style.setProperty('--clip',`inset(${r.t.toFixed(1)}px ${r.l.toFixed(1)}px ${r.b.toFixed(1)}px ${r.l.toFixed(1)}px round ${r.w/2}px ${r.w/2}px 0 0)`);
+   setTimeout(()=>{pl.classList.add('exit');requestAnimationFrame(()=>pl.style.setProperty('--clip','inset(0px 0px 0px 0px round 0px 0px 0px 0px)'));
+    setTimeout(()=>{reveal(true);lenis&&lenis.start();pl.style.transition='opacity .6s';pl.style.opacity='0';setTimeout(()=>pl.classList.add('gone'),650)},1400)},380)}})(st)}
+requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>
